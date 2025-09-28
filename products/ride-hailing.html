@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<link href="/assets/main/favicon.png" rel="icon" type="image/png"/>
+<link href="/assets/fonts/satoshi/style.css" rel="stylesheet"/>
+<link href="/css/style.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Satoshi', 'sans-serif']
+                    },
+                    colors: {
+                        accent: '#26D586',
+                        accentLight: '#7de1aa',
+                        accentDark: '#173C32',
+                        fg: '#000000',
+                        fgFaded: '#696664',
+                        bg: '#FFFFFF',
+                        bgSubdark: '#EAE5DE',
+                        bgDark: '#F7F5F2',
+                        dots: '#B2B2B2'
+                    },
+                }
+            }
+        }
+    </script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ATOM | Products | Vehicle sharing</title>
+</head>
+<body>
+<nav class="fixed z-[120] left-0 top-0 w-full bg-bg border-b border-bgDark">
+<div class="container relative">
+<div class="flex justify-between items-center lg:py-[20px] py-4">
+<a class="shrink-0" href="/">
+<img alt="ATOM Mobility Logo" class="w-[160px]" src="/assets/main/logo.svg"/>
+</a>
+<ul class="hidden lg:flex flex-row justify-center items-stretch [&amp;&gt;li]:cursor-pointer">
+<li class="px-5 font-medium lg:-my-[20px] lg:py-[20px]" data-submenu="products">Products</li>
+<li class="px-5 font-medium lg:-my-[20px] lg:py-[20px]" data-submenu="features">Features</li>
+<li class="px-5 font-medium lg:-my-[20px] lg:py-[20px]">Customers</li>
+<li class="px-5 font-medium lg:-my-[20px] lg:py-[20px]">Resources</li>
+<li class="pl-5 font-medium lg:-my-[20px] lg:py-[20px]"><a href="/pricing">Pricing</a></li>
+</ul>
+<div class="hidden lg:block">
+<div class="accent-btn arrow-btn">Request your demo</div>
+</div>
+<button aria-expanded="false" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white/90 shadow border border-bgDark" data-menu-toggle="" type="button">
+<span class="sr-only">Open menu</span>
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+<path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="invisible opacity-0 pointer-events-none transition-opacity duration-300 ease-out absolute left-0 right-0 top-[100%] bg-bg border-t border-bgDark/60 shadow-[0_22px_38px_-18px_rgba(0,0,0,0.22)]" data-submenu-panel="" id="desktop-submenu">
+<div class="container">
+<div class="transition-opacity duration-300 ease-out" data-submenu-inner=""></div>
+</div>
+</div>
+<div aria-hidden="true" class="fixed inset-0 z-[200] hidden" data-menu="">
+<div class="absolute inset-0 bg-black/40" data-menu-backdrop=""></div>
+<aside class="absolute right-0 top-0 h-full w-[92vw] max-w-[26rem] bg-bg shadow-xl translate-x-full transition-transform duration-300 will-change-transform flex flex-col" data-menu-panel="">
+<div class="flex items-center justify-between p-4 border-b border-bgDark/60">
+<img alt="ATOM Mobility Logo" class="w-[120px]" src="/assets/main/logo.svg"/>
+<button aria-label="Close menu" class="w-9 h-9 inline-flex items-center justify-center rounded-full bg-bgDark/60 hover:bg-bgSubdark" data-menu-close="" type="button">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+<path d="M6 18L18 6M6 6l12 12" stroke-linecap="round"></path>
+</svg>
+</button>
+</div>
+<nav class="p-4 overflow-y-auto">
+<ul class="flex flex-col divide-y divide-bgDark/80">
+<li class="py-4" data-menu-acc="">
+<button class="w-full flex items-center justify-between font-bold text-lg" data-menu-acc-btn="" type="button">
+                                Products
+                                <svg class="w-5 h-5 shrink-0 transition-transform" fill="currentColor" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06L10.53 12.5a.75.75 0 01-1.06 0L5.25 8.29a.75.75 0 01-.02-1.08z" fill-rule="evenodd"></path>
+</svg>
+</button>
+<div class="mt-3 space-y-2 hidden" data-menu-acc-panel="">
+<a class="block text-fgFaded hover:underline" href="/products/vehicle-sharing">Vehicle
+                                    sharing software</a>
+<a class="block text-fgFaded hover:underline" href="/products/digital-rental">Digital
+                                    rental software</a>
+<a class="block text-fgFaded hover:underline" href="/products/ride-hailing">Ride-hailing
+                                    software</a>
+<a class="block text-fgFaded hover:underline" href="/products/marketplace">Vehicle
+                                    marketplace</a>
+</div>
+</li>
+<li class="py-4" data-menu-acc="">
+<button class="w-full flex items-center justify-between font-bold text-lg" data-menu-acc-btn="" type="button">
+                                Features
+                                <svg class="w-5 h-5 shrink-0 transition-transform" fill="currentColor" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06L10.53 12.5a.75.75 0 01-1.06 0L5.25 8.29a.75.75 0 01-.02-1.08z" fill-rule="evenodd"></path>
+</svg>
+</button>
+<div class="mt-3 space-y-2 hidden" data-menu-acc-panel="">
+<a class="block text-fgFaded hover:underline" href="/top-features/rider-app">Rider
+                                    app</a>
+<a class="block text-fgFaded hover:underline" href="/top-features/dashboard">Dashboard</a>
+<a class="block text-fgFaded hover:underline" href="/top-features/operator-app">Operator
+                                    app</a>
+<a class="block text-fgFaded hover:underline" href="/top-features/driver-app">Driver
+                                    app</a>
+<a class="block text-fgFaded hover:underline" href="/top-features/payments">Payments</a>
+<a class="block text-fgFaded hover:underline" href="/top-features/connectivity">Connectivity</a>
+<a class="block text-fgFaded hover:underline" href="/top-features/marketing">Marketing</a>
+<a class="block text-fgFaded hover:underline" href="/top-features/analytics">Analytics</a>
+<a class="block text-fgFaded hover:underline" href="/top-features/integrations">Integrations &amp; API</a>
+</div>
+</li>
+<li class="py-4"><a class="block font-bold text-lg" href="/customers">Customers</a></li>
+<li class="py-4"><a class="block font-bold text-lg" href="/resources">Resources</a></li>
+<li class="py-4"><a class="block font-bold text-lg" href="/pricing">Pricing</a></li>
+</ul>
+<div class="pt-6">
+<a class="accent-btn arrow-btn w-full block text-center" href="/ask">Request your demo</a>
+</div>
+</nav>
+</aside>
+</div>
+</nav>
+<header class="py-20 w-full pt-32">
+<div class="container flex gap-20 flex-col lg:flex-row items-center justify-between">
+<div class="flex-[0.49] overflow-hidden rounded-xl">
+<img alt="Vehicle Sharing Hero" class="w-full h-auto" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/677eb84048d1847f9ba7dcbf_64c86fb588a0b45f1f71dbfe_Vehicle%2520Sharing%2520-%2520Main%2520Hero.webp"/>
+</div>
+<div class="space-y-6 flex-[0.51]">
+<div class="py-3 px-6 text-fgFaded uppercase font-semibold rounded-full bg-bgDark inline-block">
+                    Ride-hailing software
+                </div>
+<h1 class="text-[2rem] lg:text-[2.6rem] font-bold">Launch your ride-hailing or taxi platform in 20 days!
+                </h1>
+<p class="text-fgFaded text-lg">All the technology you need to launch your own ride-hailing or taxi
+                    business. Cars, vans, trucks, rickshaw, boats and more.</p>
+<div class="accent-btn text-lg px-8 pr-12 arrow-btn">Request your demo</div>
+</div>
+</div>
+</header>
+<section class="w-full lg:mb-0 bg-bgDark">
+<div class="container py-20 pt-28 space-y-24 md:pt-20">
+<div class="w-full flex flex-col lg:flex-row justify-between items-start">
+<h2 class="text-[2rem] lg:mb-0 mb-4 lg:w-[60%] lg:max-w-[60%] lg:min-w-[60%] lg:text-[2.6rem] font-bold">Ready-to-go tech solution for ride-hailing
+                    and taxi businesses</h2>
+<p class="text-fgFaded text-lg">ATOM empowers entrepreneurs to launch their own mobility solutions. Our
+                    platform eliminates all the technological headaches. It reduces barriers to launching a ride-hailing
+                    app in even the smallest cities. Our customers are entrepreneurs and taxi companies, who understand
+                    the local market needs better than anybody. We help them to focus on marketing and operations while
+                    we take care of the technology.</p>
+</div>
+<div class="w-full flex flex-col lg:gap-0 gap-4 lg:flex-row justify-between items-center">
+<div class="space-y-8 w-full lg:w-[32rem] py-12 bg-bg rounded-lg">
+<h3 class="text-center w-full lg:text-[2rem] font-bold">Suited for any vehicle type</h3>
+<div class="grid gap-y-6 grid-cols-3 my-20 w-[60%] mx-auto">
+<img alt="scooter" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab006ce0f1ab606d36ad1_Bicycle.svg"/>
+<img alt="moped" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab007b171fa317ab68efc_Bicycle-1.svg"/>
+<img alt="bicycle" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab00716ab5e61f13a3dd3_Bicycle-2.svg"/>
+<img alt="motorcycle" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab0065644b62812c87603_Bicycle-3.svg"/>
+<img alt="motorcycle" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab007b171fa74f2b68efb_Bicycle-4.svg"/>
+<img alt="golf cart" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab0078e7082a1e68b507b_Bicycle-5.svg"/>
+<img alt="car" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab007fe7c0a2c60843d91_Bicycle-7.svg"/>
+<img alt="sailboat" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab007326b46504db20e94_Bicycle-8.svg"/>
+<img alt="wave runner" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab006eb05a080745a45af_Bicycle-9.svg"/>
+<img alt="segway" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab37dd1bf1373fd0a5ede_Bicycle.svg"/>
+<img alt="truck" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab007c39efb5c3a05864d_Bicycle-10.svg"/>
+<img alt="question" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab007da8e8645ca42a4fc_Bicycle-11.svg"/>
+</div>
+</div>
+<svg class="w-10 h-10 lg:rotate-0 rotate-90" fill="none" height="100%" viewbox="0 0 41 33" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M24.757 32.4492L21.976 29.626L32.9047 18.333H0.0373535V14.2998H32.9047L21.976 3.00684L24.757 0.183594L40.3694 16.3164L24.757 32.4492Z" fill="#D1D0CF"></path>
+</svg>
+<div class="space-y-8 block w-full lg:w-[42rem] py-12 bg-accentDark rounded-lg">
+<h3 class="text-center w-full lg:text-[2rem] font-bold text-bg">Suited for any operating model</h3>
+<div class="grid gap-y-8 gap-x-10 grid-cols-2 lg:grid-cols-3 my-20 w-[80%] mx-auto">
+<div class="flex flex-col justify-start items-center p-4 rounded-xl gap-6 bg-bg h-full">
+<img alt="location" class="w-14 h-14" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab28f5644b6b478c89e99_Frame%20805.svg"/>
+<div class="font-bold text-center">Free-floating sharing</div>
+</div>
+<div class="flex flex-col justify-start items-center p-4 rounded-xl gap-6 bg-bg h-full">
+<img alt="map" class="icon-1x1-xlarge" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab28efe7c0a7a4184641f_Frame%20805-1.svg"/>
+<div class="font-bold text-center">Station-based sharing</div>
+</div>
+<div class="flex flex-col justify-start items-center p-4 rounded-xl gap-6 bg-bg h-full">
+<img alt="waypoints" class="icon-1x1-xlarge" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab28f3979bf81b106ac18_Frame%20805-2.svg"/>
+<div class="font-bold text-center">Mix of free-floating &amp; docks</div>
+</div>
+<div class="flex flex-col justify-start items-center p-4 rounded-xl gap-6 bg-bg h-full">
+<img alt="corporate" class="icon-1x1-xlarge" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab28f1142164802d4aa85_Frame%20805-3.svg"/>
+<div class="font-bold text-center">Corporate sharing</div>
+</div>
+<div class="flex flex-col justify-start items-center p-4 rounded-xl gap-6 bg-bg h-full">
+<img alt="wallet" class="icon-1x1-xlarge" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab28fde40afa51b3f186b_Frame%20805-4.svg"/>
+<div class="font-bold text-center">Book/rent type of business</div>
+</div>
+<div class="flex flex-col justify-start items-center p-4 rounded-xl gap-6 bg-bg h-full">
+<img alt="sharing" class="icon-1x1-xlarge" loading="lazy" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644ab28fff37a075a2f1b157_Frame%20805-5.svg"/>
+<div class="font-bold text-center">Peer-to-Peer sharing</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full bg-accentDark">
+<div class="container py-20 pt-28 md:pt-20">
+<div class="w-full overflow-hidden relative" data-slider="" data-transition="1">
+<div class="overflow-hidden flex flex-row flex-nowrap w-full items-stretch rounded-[.625rem] bg-bg" data-slides="">
+<div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0" data-slide="">
+<div class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+<div class="space-y-2 sm:space-y-3">
+<h2 class="text-[2rem] sm:text-[2.5rem] font-bold">The Story of Qick</h2>
+<p class="text-fgFaded font-medium">Spain, operates in 4 cities</p>
+</div>
+<p class="text-[1rem] sm:text-[1.125rem] font-bold">ATOM Mobility helped Qick to integrate
+                                Segway Max and Acton scooters and launch the platform in record time – 3 days! This is
+                                how Qick became the first sharing operator in the city.</p>
+<div class="flex flex-row gap-4 mt-auto">
+<button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+<button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+</div>
+</div>
+<div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+<img alt="" class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom" src="/assets/images/index-stories/1.webp"/>
+</div>
+</div>
+<div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0" data-slide="">
+<div class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+<div class="space-y-2 sm:space-y-3">
+<h2 class="text-[2rem] sm:text-[2.5rem] font-bold">GreenGo chooses ATOM Mobility</h2>
+<p class="text-fgFaded font-medium">Slovenia, operates in 4 cities</p>
+</div>
+<p class="text-[1rem] sm:text-[1.125rem] font-bold">“We spent two years developing a
+                                car-sharing app in-house. And even after all our efforts it still wasn't half as good as
+                                ATOM Mobility's platform.” – Peter Mraz, GreenGo's manager.</p>
+<div class="flex flex-row gap-4 mt-auto">
+<button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+<button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+</div>
+</div>
+<div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+<img alt="" class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom" src="/assets/images/index-stories/2.webp"/>
+</div>
+</div>
+<div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0" data-slide="">
+<div class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+<div class="space-y-2 sm:space-y-3">
+<h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Why Go Green City chooses ATOM</h2>
+<p class="text-fgFaded font-medium">Switzerland</p>
+</div>
+<p class="text-[1rem] sm:text-[1.125rem] font-bold">Go Green City quickly landed with ATOM
+                                Mobility as it met Jose's criteria – professional, responsive, and not too big.</p>
+<div class="flex flex-row gap-4 mt-auto">
+<button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+<button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+</div>
+</div>
+<div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+<img alt="" class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom" src="/assets/images/index-stories/3.webp"/>
+</div>
+</div>
+<div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0" data-slide="">
+<div class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+<div class="space-y-2 sm:space-y-3">
+<h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Fleet launch in 2 weeks</h2>
+<p class="text-fgFaded font-medium">Portugal</p>
+</div>
+<p class="text-[1rem] sm:text-[1.125rem] font-bold">From zero to launch in 14 days with
+                                branded apps and ready IoT integrations.</p>
+<div class="flex flex-row gap-4 mt-auto">
+<button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+<button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+</div>
+</div>
+<div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+<img alt="" class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom" src="/assets/images/index-stories/4.webp"/>
+</div>
+</div>
+<div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0" data-slide="">
+<div class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+<div class="space-y-2 sm:space-y-3">
+<h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Scaling to new cities</h2>
+<p class="text-fgFaded font-medium">Poland</p>
+</div>
+<p class="text-[1rem] sm:text-[1.125rem] font-bold">Expansion from 1 to 6 cities powered by
+                                analytics and heat maps.</p>
+<div class="flex flex-row gap-4 mt-auto">
+<button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+<button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+</div>
+</div>
+<div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+<img alt="" class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom" src="/assets/images/index-stories/5.webp"/>
+</div>
+</div>
+<div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0" data-slide="">
+<div class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+<div class="space-y-2 sm:space-y-3">
+<h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Mixed fleet made easy</h2>
+<p class="text-fgFaded font-medium">Germany</p>
+</div>
+<p class="text-[1rem] sm:text-[1.125rem] font-bold">Scooters, bikes, mopeds and cars under
+                                one platform and one app.</p>
+<div class="flex flex-row gap-4 mt-auto">
+<button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+<button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+</div>
+</div>
+<div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+<img alt="" class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom" src="/assets/images/index-stories/6.webp"/>
+</div>
+</div>
+<div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0" data-slide="">
+<div class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+<div class="space-y-2 sm:space-y-3">
+<h2 class="text-[2rem] sm:text-[2.5rem] font-bold">From rental to sharing</h2>
+<p class="text-fgFaded font-medium">Italy</p>
+</div>
+<p class="text-[1rem] sm:text-[1.125rem] font-bold">Digital rental upgraded with keyless
+                                access and automated pricing.</p>
+<div class="flex flex-row gap-4 mt-auto">
+<button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+<button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+</div>
+</div>
+<div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+<img alt="" class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom" src="/assets/images/index-stories/7.webp"/>
+</div>
+</div>
+<div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0" data-slide="">
+<div class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+<div class="space-y-2 sm:space-y-3">
+<h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Ride-hailing, simplified</h2>
+<p class="text-fgFaded font-medium">UAE</p>
+</div>
+<p class="text-[1rem] sm:text-[1.125rem] font-bold">Automated dispatch and driver app help
+                                keep ETAs low and utilization high.</p>
+<div class="flex flex-row gap-4 mt-auto">
+<button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+<button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+</div>
+</div>
+<div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+<img alt="" class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom" src="/assets/images/index-stories/8.webp"/>
+</div>
+</div>
+<div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0" data-slide="">
+<div class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+<div class="space-y-2 sm:space-y-3">
+<h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Lower ops cost</h2>
+<p class="text-fgFaded font-medium">Czech Republic</p>
+</div>
+<p class="text-[1rem] sm:text-[1.125rem] font-bold">Smart task distribution decreased
+                                rebalancing time by 28% month-over-month.</p>
+<div class="flex flex-row gap-4 mt-auto">
+<button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+<button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+</div>
+</div>
+<div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+<img alt="" class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom" src="/assets/images/index-stories/9.webp"/>
+</div>
+</div>
+<div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0" data-slide="">
+<div class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+<div class="space-y-2 sm:space-y-3">
+<h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Enterprise reliability</h2>
+<p class="text-fgFaded font-medium">Worldwide</p>
+</div>
+<p class="text-[1rem] sm:text-[1.125rem] font-bold">High uptime and monthly feature releases
+                                keep operators competitive.</p>
+<div class="flex flex-row gap-4 mt-auto">
+<button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+<button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+</div>
+</div>
+<div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+<img alt="" class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom" src="/assets/images/index-stories/10.webp"/>
+</div>
+</div>
+</div>
+<div class="flex flex-row gap-6 absolute top-6 left-4 right-4 lg:top-auto lg:bottom-10 lg:left-[calc(532px+3rem)] lg:right-10 justify-between items-center">
+<div class="flex flex-row gap-2" data-classes="bg-dots w-2 h-2 rounded-full" data-dots=""></div>
+<div class="flex flex-row gap-4 sm:gap-6">
+<div class="w-10 h-10 rounded-full bg-accent text-bg flex items-center justify-center cursor-pointer" data-prev="">
+<span class="block w-full h-full bg-bg scale-150 rotate-[180deg]" style="mask: url('/assets/icons/arrow-right.svg') center center no-repeat; -webkit-mask: url('/assets/icons/arrow-right.svg') center center no-repeat;"></span>
+</div>
+<div class="w-10 h-10 rounded-full bg-accent text-bg flex items-center justify-center cursor-pointer" data-next="">
+<span class="block w-full h-full bg-bg scale-150" style="mask: url('/assets/icons/arrow-right.svg') center center no-repeat; -webkit-mask: url('/assets/icons/arrow-right.svg') center center no-repeat;"></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-bg">
+<div class="container mx-auto px-4 lg:px-8 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+<div class="space-y-6">
+<h2 class="text-[2.25rem] lg:text-[3rem] font-bold">Customer app</h2>
+<ul class="text-fgFaded max-w-xl list-disc pl-6 space-y-2">
+<li>The fastest way to launch. Get your ready-to-go customized and branded ride-hailing app in 20
+                        days.</li>
+<li>Customize 30+ parameters: your city, your fleet, your language, your logo, your colours, your
+                        pricing, your rules and more.</li>
+<li>Beautiful UI. We tailor every screen so the app looks and works great. Customer will create
+                        account and request a ride in a few taps.</li>
+</ul>
+<div class="flex gap-4">
+<button class="accent-btn">Learn more</button>
+<button class="accent-btn arrow-btn">Request your demo</button>
+</div>
+</div>
+<div class="rounded-xl overflow-hidden">
+<img alt="Rider App" class="w-full h-auto" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/677eb83ebf8f38ef9cdd6ebf_64b5986d26b1a174ef290b36_Customer%2520App%2520(Ride-Hail).webp"/>
+</div>
+</div>
+</section>
+<section class="bg-bg">
+<div class="container mx-auto px-4 lg:px-8 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+<div class="rounded-xl overflow-hidden order-2 lg:order-1">
+<img alt="Operational App" class="w-full h-auto" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/677eb83ebf8f38ef9cdd6ebc_64b59bcf07c46b64271daba1_Driver%2520App%2520(Ride%2520Hailing).webp"/>
+</div>
+<div class="space-y-6 order-1 lg:order-2">
+<h2 class="text-[2.25rem] lg:text-[3rem] font-bold">Driver app</h2>
+<ul class="text-fgFaded max-w-xl list-disc pl-6 space-y-2">
+<li>Receive ride requests <br/>
+                        Drivers can go online with the tap of a button and will receive ride requests to accept or
+                        decline them.</li>
+<li>Automated dispatch <br/>
+                        When a customer requests the ride, they are matched with a closest available driver
+                        automatically.</li>
+<li>Easy in app navigation <br/>
+                        Help your drivers easily find customer and notify them once they have arrived.</li>
+</ul>
+<div class="flex gap-4">
+<button class="accent-btn">Learn more</button>
+<button class="accent-btn arrow-btn">Request your demo</button>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-bg">
+<div class="container mx-auto px-4 lg:px-8 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+<div class="space-y-6">
+<h2 class="text-[2.25rem] lg:text-[3rem] font-bold">Powerful dashboard</h2>
+<p class="text-fgFaded max-w-xl">Manage your drivers, customers, team and settings in one place easily
+                </p>
+<ul class="text-fgFaded max-w-xl list-disc pl-6 space-y-2">
+<li>Real-time data about rides and drivers</li>
+<li>Heat map and analytics to help you reach the demand</li>
+<li>Secure access with different roles &amp; limitations for your team</li>
+</ul>
+<div class="flex gap-4">
+<button class="accent-btn">Learn more</button>
+<button class="accent-btn arrow-btn">Request your demo</button>
+</div>
+</div>
+<div class="rounded-xl overflow-hidden">
+<img alt="Dashboard" class="w-full h-auto" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/677eb84048d1847f9ba7dcc2_64b567db11bb13f2ed2442ff_Highlight%25203%2520Image%2520(Vehicle%2520Sharing).webp"/>
+</div>
+</div>
+</section>
+<section class="bg-bg">
+<div class="container mx-auto px-4 lg:px-8 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+<div class="space-y-6 order-2 lg:order-1">
+<h2 class="text-[2.25rem] lg:text-[3rem] font-bold">Integrations &amp; API</h2>
+<p class="text-fgFaded max-w-xl">ID/license verification, push notifications, open API, MDS, GBFS,
+                    analytics, local payment systems and more ready-to-use third-party service integrations.</p>
+<div class="flex gap-4">
+<button class="accent-btn">Learn more</button>
+<button class="accent-btn arrow-btn">Request your demo</button>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<div class="grid grid-cols-2 gap-5 lg:gap-8 h-[80vh]">
+<div class="h-full overflow-hidden">
+<div class="flex flex-col gap-5 animate-[scroll-y_40s_linear_infinite]">
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Amplitude" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452acd4a47b293f4d0846ef_Amplitude.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Anadue" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b1bf0925f5101e23218c_Anadue.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Dexatel" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b1cd4173b32a5a12f53a_Dexatel.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Intercom" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b1d5d9a1ae8d4d762892_Intercom.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Mapbox" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b1e806b4288392793bf3_Mapbox.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Mavenoid" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b1f46257dcf93d179aed_Mavenoid.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="MDS" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b20798537e34e9c5595b_MDS.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="OneSignal" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b21cff1f795a89ac1344_OneSignal.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Route Mobile" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b2293cdca3db330626fd_Route%20Mobile.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Sumsub" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b23fff1f7960edac15b6_Sumsub.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="TurboSMS" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b2558e5d2f5337d1a631_TurboSMS.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Twilio" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b26e8e5d2f365fd1a6e5_Twilio.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Unifonic" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b2863cdca33691062d11_Unifonic.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Veriff" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b2a13cdca3ecb5062ffb_Veriff.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Vianova" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b2ba1d68f9928fb72e56_Vianova.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Zendesk" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b2d6e1447fcc5015e16a_Zendesk.svg"/>
+</div>
+<div class="flex flex-col gap-5">
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Amplitude" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452acd4a47b293f4d0846ef_Amplitude.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Anadue" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b1bf0925f5101e23218c_Anadue.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Dexatel" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b1cd4173b32a5a12f53a_Dexatel.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Intercom" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b1d5d9a1ae8d4d762892_Intercom.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Mapbox" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b1e806b4288392793bf3_Mapbox.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Mavenoid" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b1f46257dcf93d179aed_Mavenoid.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="MDS" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b20798537e34e9c5595b_MDS.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="OneSignal" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b21cff1f795a89ac1344_OneSignal.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Route Mobile" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b2293cdca3db330626fd_Route%20Mobile.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Sumsub" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b23fff1f7960edac15b6_Sumsub.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="TurboSMS" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b2558e5d2f5337d1a631_TurboSMS.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Twilio" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b26e8e5d2f365fd1a6e5_Twilio.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Unifonic" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b2863cdca33691062d11_Unifonic.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Veriff" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b2a13cdca3ecb5062ffb_Veriff.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Vianova" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b2ba1d68f9928fb72e56_Vianova.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Zendesk" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b2d6e1447fcc5015e16a_Zendesk.svg"/>
+</div>
+</div>
+</div>
+</div>
+<div class="h-full overflow-hidden">
+<div class="flex flex-col gap-5 animate-[scroll-y_40s_linear_infinite_reverse]">
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Adyen" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b5b1f49a384380325b6e_Adyen.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Apple Pay" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b5c5a354bd8a69effce2_Apple_Pay_Mark_RGB_041619.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Bancontact" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b5d46a9d10922e6979e5_bancontact.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Checkout.com" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b5ea6257dc1f5717dccc_checkout.com.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Concord Bank" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b5fea47b29396e08d188_Concord%20Bank.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="E Xezine" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b6158a3838039ebdb6d0_E%20Xezine.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="First Atlantic Commerce" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b625c1ab4db65e2394ae_first-atlantic-commerce-logo.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Flutterwave" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b6400feda48f8f223f8d_flutterwave.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Google Pay" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b64e8e5d2f3f15d1fa5c_google-pay-mark_800.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Hyperpay" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b65a8fda7cda74db982d_Hyperpay-logo-svg.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Klarna" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b66b6a9d106baa6982d5_Klarna.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Klix" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b67cb9602e74208dda2d_klix.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Kushki" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b68d6a9d10903d69879d_Kushki.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="LiqPay" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b6cd1d1a3e43c178b712_LiqPay%20logo.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="PayPal" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b6ee0e26f6f969d04c53_PayPal.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="PUMB" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b6fb504d92ba38ed859b_pumb.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Stripe" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b7093c1d6978270b5e41_Stripe%20logo.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Swedbank" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b71e54513267b938cbca_Swedbank.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Worldline" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b7310e26f67718d04ee6_worldline.svg"/>
+</div>
+<div class="flex flex-col gap-5">
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Adyen" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b5b1f49a384380325b6e_Adyen.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Apple Pay" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b5c5a354bd8a69effce2_Apple_Pay_Mark_RGB_041619.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Bancontact" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b5d46a9d10922e6979e5_bancontact.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Checkout.com" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b5ea6257dc1f5717dccc_checkout.com.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Concord Bank" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b5fea47b29396e08d188_Concord%20Bank.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="E Xezine" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b6158a3838039ebdb6d0_E%20Xezine.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="First Atlantic Commerce" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b625c1ab4db65e2394ae_first-atlantic-commerce-logo.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Flutterwave" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b6400feda48f8f223f8d_flutterwave.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Google Pay" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b64e8e5d2f3f15d1fa5c_google-pay-mark_800.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Hyperpay" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b65a8fda7cda74db982d_Hyperpay-logo-svg.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Klarna" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b66b6a9d106baa6982d5_Klarna.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Klix" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b67cb9602e74208dda2d_klix.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Kushki" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b68d6a9d10903d69879d_Kushki.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="LiqPay" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b6cd1d1a3e43c178b712_LiqPay%20logo.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="PayPal" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b6ee0e26f6f969d04c53_PayPal.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="PUMB" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b6fb504d92ba38ed859b_pumb.png"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Stripe" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b7093c1d6978270b5e41_Stripe%20logo.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Swedbank" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b71e54513267b938cbca_Swedbank.svg"/>
+</div>
+<div class="flex items-center justify-center w-44 h-12 border border-[#F0ECE6] rounded-md bg-white">
+<img alt="Worldline" class="max-h-6 opacity-90" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6452b7310e26f67718d04ee6_worldline.svg"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-bgDark">
+<div class="container flex flex-col gap-6 justify-center items-center">
+<h2 class="text-fgFaded font-medium">CORE ATOM MOBILITY FEATURES</h2>
+<h3 class="font-bold text-center text-[3rem] max-w-[700px]">300+ features to become a market leader</h3>
+<p class="text-fgFaded max-w-[700px] text-[1.1rem] text-center">Gain your competitive advantage with an
+                unmatched feature set.</p>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6 w-full my-20" style="grid-auto-rows: 1fr;">
+<div class="flex flex-col gap-3 py-8 px-6 bg-bg rounded-[.625rem] cursor-pointer transition hover:-translate-y-1">
+<img class="w-10 h-10" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/646d65c3aab44e9fcf635187_643e17170523438682012030_Icon.webp"/>
+<h4 class="font-bold arrow-btn inline w-fit">Rider app</h4>
+<p class="mt-2">Customized and easy-to-use native mobile applications (iOS and Android) with
+                        beautiful interface</p>
+</div>
+<div class="flex flex-col gap-3 py-8 px-6 bg-bg rounded-[.625rem] cursor-pointer transition hover:-translate-y-1">
+<img class="w-10 h-10" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/646d65c25a50c623a6d6a04f_643e180a1ef7d06fc435d032_Icon-1.webp"/>
+<h4 class="font-bold arrow-btn inline w-fit">Dashboard</h4>
+<p class="mt-2">Real-time fleet data, CRM system, fleet management, zones &amp; geofencing, pricing
+                        and more</p>
+</div>
+<div class="flex flex-col gap-3 py-8 px-6 bg-bg rounded-[.625rem] cursor-pointer transition hover:-translate-y-1">
+<img class="w-10 h-10" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/646d65c38fd20bb4f2d36997_6463969f4d9bf8e077c3cc75_Operator%2520Icon.webp"/>
+<h4 class="font-bold arrow-btn inline w-fit">Operator app</h4>
+<p class="mt-2">Easy in app navigation &amp; routing, bulk vehicle edit, smart task distribution
+                        engine, notes and more</p>
+</div>
+<div class="flex flex-col gap-3 py-8 px-6 bg-bg rounded-[.625rem] cursor-pointer transition hover:-translate-y-1">
+<img class="w-10 h-10" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/646d57e9b8a4e951cc27acd4_643e19157d807cf0031d6c13_Icon-2.webp"/>
+<h4 class="font-bold arrow-btn inline w-fit">Driver app</h4>
+<p class="mt-2">Receive ride requests, automated dispatch, easy in-app navigation and more</p>
+</div>
+<div class="flex flex-col gap-3 py-8 px-6 bg-bg rounded-[.625rem] cursor-pointer transition hover:-translate-y-1">
+<img class="w-10 h-10" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6466ac3f1b25ca3894ffce9d_payments.svg"/>
+<h4 class="font-bold arrow-btn inline w-fit">Payments</h4>
+<p class="mt-2">Integrated with Stripe, Adyen, PayPal, Apple Pay, Google Pay, Klarna, Checkout,
+                        Hyperpay, Bambora, Swedbank, Concord, Kushki, Flutterwave, Expressbank, PUMB, Klix and more</p>
+</div>
+<div class="flex flex-col gap-3 py-8 px-6 bg-bg rounded-[.625rem] cursor-pointer transition hover:-translate-y-1">
+<img class="w-10 h-10" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/646d65c29296ebf2dd2a2755_643e1b32b5017647131649cc_Icon-6.webp"/>
+<h4 class="font-bold arrow-btn inline w-fit">Connectivity</h4>
+<p class="mt-2">Hardware agnostic, full remote control of the vehicle, integrations with telematics
+                        systems and more</p>
+</div>
+<div class="flex flex-col gap-3 py-8 px-6 bg-bg rounded-[.625rem] cursor-pointer transition hover:-translate-y-1">
+<img class="w-10 h-10" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/646d65c26e41a4e6dc728300_643e1b1c044855d94defb81f_Icon-5.webp"/>
+<h4 class="font-bold arrow-btn inline w-fit">Marketing</h4>
+<p class="mt-2">In-app messages, push notifications, email marketing, loyalty program, referral
+                        program and more</p>
+</div>
+<div class="flex flex-col gap-3 py-8 px-6 bg-bg rounded-[.625rem] cursor-pointer transition hover:-translate-y-1">
+<img class="w-10 h-10" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/646d65c3900412d506c887af_643e1b43504dc026062f4c92_Icon-7.webp"/>
+<h4 class="font-bold arrow-btn inline w-fit">Analytics</h4>
+<p class="mt-2">User and ride analytics, heat maps, smart demand prediction, conversion funnels and
+                        more</p>
+</div>
+<div class="flex flex-col gap-3 py-8 px-6 bg-bg rounded-[.625rem] cursor-pointer transition hover:-translate-y-1">
+<img class="w-10 h-10" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/645179958b99f50e68045efa_Integrations.svg"/>
+<h4 class="font-bold arrow-btn inline w-fit">Integrations &amp; API</h4>
+<p class="mt-2">ID/driver licence verification, online customer support chats, open API, MDS, GBFS,
+                        local payment systems and more</p>
+</div>
+</div>
+<div class="flex flex-row items-stretch gap-6">
+<button class="bg-bg text-fg hover:bg-bgSubdark accent-btn arrow-btn">View all features</button>
+<button class="arrow-btn accent-btn">Request your demo</button>
+</div>
+</div>
+</section>
+<section class="py-20 bg-accentDark">
+<div class="container lg:px-40">
+<div class="w-full rounded-xl bg-bg py-32 flex justify-center">
+<div class="lg:w-[80%] w-full mx-auto space-y-12 lg:px-0 px-6">
+<div class="flex lg:flex-row flex-col gap-6">
+<img class="w-[120px] h-[120px] rounded-xl" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/6448ad14bcaa73ae523e935b_6448ace58d7281f2b8376102_quick-thumbnail.webp"/>
+<div class="space-y-4">
+<h3 class="font-bold text-[2rem] lg:text-[3rem]">The advantage of being small. The story of Qick.</h3>
+<p class="text-fgFaded text-[1.1rem]">Sweden, operates in 6 cities</p>
+</div>
+</div>
+<p class="text-[1.1rem] lg:ext-[1.6rem] font-semibold">ATOM Mobility helped Qick to integrate
+                        Segway Max and Acton scooters and launch the platform in record time – 3 days! This is
+                        how Qick became the first sharing operator in the city.</p>
+<div class="flex lg:flex-row flex-col gap-8"> <button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                            story</button>
+<button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                            all customers</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20">
+<div class="container grid grid-cols-1 lg:grid-cols-[1fr_1.2fr] gap-6">
+<div class="flex flex-col gap-6">
+<h2 class="text-fgFaded font-medium">DISCOVER SUPERAPP</h2>
+<h3 class="font-bold text-[3rem]">One SUPERAPP. Many possibilities</h3>
+<p class="text-fgFaded text-[1.1rem]">ATOM Mobility helps you easily expand to other
+                    business verticals and create your own unique superapp. Vehicle sharing, digital rental and
+                    ride-hailing - 3 products within a single platform.</p>
+</div>
+<div class="space-y-4">
+<div class="grid grid-cols-3 gap-6">
+<div class="w-full">
+<img class="w-[200%] max-w-[200%] -translate-x-1/2" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/677eb84048d1847f9ba7dca1_64adb74c448765a02c65ae9c_CTA%2520Section%2520Mockup%2520-%2520Vehicle%2520sharing.webp"/>
+</div>
+<div class="w-full">
+<img class="w-[200%] max-w-[200%] -translate-x-1/2" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/677eb83e049129aedb36c9f0_64adb767ae0a8b2f3ea01a4e_CTA%2520Section%2520Mockup%2520-%2520Digital%2520rental.webp"/>
+</div>
+<div class="w-full">
+<img class="w-[200%] max-w-[200%] -translate-x-1/2" src="https://cdn.prod.website-files.com/643e15786c3c1ff52f75bd0d/677eb83ebf8f38ef9cdd6ec2_64adb77dee8b7f27833f2b8d_CTA%2520Section%2520Mockup%2520-%2520Ride-hailing.webp"/>
+</div>
+<h4 class="font-bold arrow-btn inline w-fit cursor-pointer transition hover:translate-x-1">Vehicle
+                        sharing</h4>
+<h4 class="font-bold arrow-btn inline w-fit cursor-pointer transition hover:translate-x-1">Digital
+                        rental</h4>
+<h4 class="font-bold arrow-btn inline w-fit cursor-pointer transition hover:translate-x-1">
+                        Ride-hailing</h4>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-accentDark">
+<div class="container flex flex-col justify-center items-center text-bg gap-12">
+<h3 class="font-bold text-center text-[3rem] max-w-[700px]">Launch your mobility platform in 20 days!</h3>
+<p class="max-w-[700px] text-[1.1rem] text-center">Multi-vehicle. Scalable. Proven.</p>
+<div class="accent-btn arrow-btn -mt-8">Request your demo</div>
+</div>
+</section>
+<section class="bg-bgDark py-20">
+<div class="container flex flex-row justify-between items-center flex-wrap">
+<div class="space-y-6">
+<h2 class="font-bold text-[2rem]">Try out ATOM demo app</h2>
+<p class="text-fgFaded">Use test credentials to log in - Phone number: +1 123123123, Code: 777777</p>
+</div>
+<div class="flex flex-row gap-12 lg:mt-0 mt-8">
+<img class="lg:w-[200px] w-[calc(50%-1.5rem)] object-cover" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/643e2b8db5017645621789fe_App%20Store.webp"/>
+<img class="lg:w-[200px] w-[calc(50%-1.5rem)] object-cover" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/643e2b90547b8c0196cbd93a_Play%20Store.webp"/>
+</div>
+</div>
+</section>
+<footer class="pt-[6rem] pb-8 bg-bg">
+<div class="container grid grid-cols-2 lg:gap-0 gap-y-10 lg:grid-cols-6">
+<!-- Products -->
+<ul class="flex flex-col gap-4">
+<li class="font-bold mb-2 uppercase">Products</li>
+<li><a class="hover:underline text-fgFaded" href="/products/vehicle-sharing">Vehicle sharing
+                        software</a></li>
+<li><a class="hver:underline text-fgFaded" href="/products/digital-rental">Digital rental software</a>
+</li>
+<li><a class="hover:underline text-fgFaded" href="/products/ride-hailing">Ride-hailing software</a></li>
+<li><a class="hover:underline text-fgFaded" href="/products/marketplace">Vehicle marketplace</a></li>
+<li><a class="hover:underline text-fgFaded" href="/pricing">Pricing</a></li>
+</ul>
+<!-- Features -->
+<ul class="flex flex-col gap-4">
+<li class="font-bold mb-2 uppercase">Features</li>
+<li><a class="hover:underline text-fgFaded" href="/features/rider-app">Rider app</a></li>
+<li><a class="hover:underline text-fgFaded" href="/features/dashboard">Dashboard</a></li>
+<li><a class="hover:underline text-fgFaded" href="/features/operator-app">Operator app</a></li>
+<li><a class="hover:underline text-fgFaded" href="/features/driver-app">Driver app</a></li>
+<li><a class="hover:underline text-fgFaded" href="/features">View all features</a></li>
+</ul>
+<!-- Use Cases -->
+<ul class="flex flex-col gap-4">
+<li class="font-bold mb-2 uppercase">Use Cases</li>
+<li><a class="hover:underline text-fgFaded" href="/use-cases/car-sharing">Car sharing software</a></li>
+<li><a class="hover:underline text-fgFaded" href="/use-cases/scooter-sharing">Scooter sharing
+                        software</a></li>
+<li><a class="hover:underline text-fgFaded" href="/use-cases/bike-sharing">Bike sharing software</a>
+</li>
+<li><a class="hover:underline text-fgFaded" href="/use-cases/moped-sharing">Moped sharing software</a>
+</li>
+<li><a class="hover:underline text-fgFaded" href="/use-cases">View all use cases</a></li>
+</ul>
+<!-- Why ATOM -->
+<ul class="flex flex-col gap-4">
+<li class="font-bold mb-2 uppercase">Why ATOM</li>
+<li><a class="hover:underline text-fgFaded" href="/about">About us</a></li>
+<li><a class="hover:underline text-fgFaded" href="/customers">Customer stories</a></li>
+<li><a class="hover:underline text-fgFaded" href="/why-choose-atom">Why choose ATOM</a></li>
+<li><a class="hover:underline text-fgFaded" href="https://www.capterra.com/p/191181/ATOM-Mobility/reviews/" rel="noopener" target="_blank">Capterra reviews</a></li>
+</ul>
+<!-- Resources -->
+<ul class="flex flex-col gap-4">
+<li class="font-bold mb-2 uppercase">Resources</li>
+<li><a class="hover:underline text-fgFaded" href="/blog">Blog</a></li>
+<li><a class="hover:underline text-fgFaded" href="/academy">ATOM Academy</a></li>
+<li><a class="hover:underline text-fgFaded" href="/hub">HUB</a></li>
+<li><a class="hover:underline text-fgFaded" href="/faq">FAQs</a></li>
+</ul>
+<!-- Connect -->
+<ul class="flex flex-col gap-4">
+<li class="font-bold mb-2 uppercase">Connect</li>
+<li><a class="hover:underline text-fgFaded" href="mailto:support@atommobility.com">support@atommobility.com</a></li>
+<li><a class="hover:underline text-fgFaded" href="https://www.linkedin.com/company/atom-mobility/" rel="noopener" target="_blank">LinkedIn</a></li>
+<li><a class="hover:underline text-fgFaded" href="/ask">Contact us</a></li>
+<li><a class="hover:underline text-fgFaded" href="/careers">Careers</a></li>
+<button class="accent-btn arrow-btn">Request your demo</button>
+</ul>
+</div>
+<div class="container">
+<hr class="w-full my-6 h-1px bg-fgFaded"/>
+<div class="flex lg:flex-row justify-between items-start lg:items-center flex-col">
+<div class="gap-4 flex lg:flex-row flex-col lg:mb-0 mb-6 items-start lg:items-center">
+<img class="w-60" src="/assets/main/logo.svg"/>
+<p class="w-64 font-medium text-fgFaded">We empower entrepreneurs to launch &amp; scale mobility
+                        platforms.</p>
+</div>
+<div class="flex lg:flex-row flex-col items-start lg:items-center gap-6">
+<span class="text-fgFaded font-medium hover:text-accent">
+                        Cookie policy
+                    </span>
+<span class="text-fgFaded font-medium hover:text-accent">
+                        Data processing agreement
+                    </span>
+<span class="text-fgFaded font-medium hover:text-accent">
+                        © 2025 ATOM Mobility
+                    </span>
+</div>
+</div>
+</div>
+</footer>
+<script src="/js/script.js"></script>
+</body>
+</html>

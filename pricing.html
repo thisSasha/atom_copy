@@ -1,0 +1,2404 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <!-- Подключённые данные -->
+    <link href="/assets/main/favicon.png" rel="icon" type="image/png" />
+    <link href="/assets/fonts/satoshi/style.css" rel="stylesheet" />
+    <link href="/css/style.css" rel="stylesheet" />
+    <!-- Цвета -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Satoshi', 'sans-serif']
+                    },
+                    colors: {
+                        accent: '#26D586',
+                        accentLight: '#7de1aa',
+                        accentDark: '#173C32',
+                        fg: '#000000',
+                        fgFaded: '#696664',
+                        bg: '#FFFFFF',
+                        bgSubdark: '#EAE5DE',
+                        bgDark: '#F7F5F2',
+                        dots: '#B2B2B2'
+                    },
+                }
+            }
+        }
+    </script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>ATOM Mobility | Technology for shared mobility</title>
+</head>
+
+<body class="bg-bg text-fg selection:bg-accent selection:text-white">
+    <nav class="fixed z-[120] left-0 top-0 w-full bg-bg border-b border-bgDark">
+        <div class="container relative">
+            <div class="flex justify-between items-center lg:py-[20px] py-4">
+                <a class="shrink-0" href="/">
+                    <img alt="ATOM Mobility Logo" class="w-[160px]" src="/assets/main/logo.svg" />
+                </a>
+                <ul class="hidden lg:flex flex-row justify-center items-stretch [&amp;&gt;li]:cursor-pointer">
+                    <li class="px-5 font-medium lg:-my-[20px] lg:py-[20px]" data-submenu="products">Products</li>
+                    <li class="px-5 font-medium lg:-my-[20px] lg:py-[20px]" data-submenu="features">Features</li>
+                    <li class="px-5 font-medium lg:-my-[20px] lg:py-[20px]">Customers</li>
+                    <li class="px-5 font-medium lg:-my-[20px] lg:py-[20px]">Resources</li>
+                    <li class="pl-5 font-medium lg:-my-[20px] lg:py-[20px]"><a href="/pricing">Pricing</a></li>
+                </ul>
+                <div class="hidden lg:block">
+                    <div class="accent-btn arrow-btn">Request your demo</div>
+                </div>
+                <button aria-expanded="false" aria-label="Open menu"
+                    class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white/90 shadow border border-bgDark"
+                    data-menu-toggle="" type="button">
+                    <span class="sr-only">Open menu</span>
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+                        <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div class="invisible opacity-0 pointer-events-none transition-opacity duration-300 ease-out absolute left-0 right-0 top-[100%] bg-bg border-t border-bgDark/60 shadow-[0_22px_38px_-18px_rgba(0,0,0,0.22)]"
+            data-submenu-panel="" id="desktop-submenu">
+            <div class="container">
+                <div class="transition-opacity duration-300 ease-out" data-submenu-inner=""></div>
+            </div>
+        </div>
+        <div aria-hidden="true" class="fixed inset-0 z-[200] hidden" data-menu="">
+            <div class="absolute inset-0 bg-black/40" data-menu-backdrop=""></div>
+            <aside
+                class="absolute right-0 top-0 h-full w-[92vw] max-w-[26rem] bg-bg shadow-xl translate-x-full transition-transform duration-300 will-change-transform flex flex-col"
+                data-menu-panel="">
+                <div class="flex items-center justify-between p-4 border-b border-bgDark/60">
+                    <img alt="ATOM Mobility Logo" class="w-[120px]" src="/assets/main/logo.svg" />
+                    <button aria-label="Close menu"
+                        class="w-9 h-9 inline-flex items-center justify-center rounded-full bg-bgDark/60 hover:bg-bgSubdark"
+                        data-menu-close="" type="button">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+                            <path d="M6 18L18 6M6 6l12 12" stroke-linecap="round"></path>
+                        </svg>
+                    </button>
+                </div>
+                <nav class="p-4 overflow-y-auto">
+                    <ul class="flex flex-col divide-y divide-bgDark/80">
+                        <li class="py-4" data-menu-acc="">
+                            <button class="w-full flex items-center justify-between font-bold text-lg"
+                                data-menu-acc-btn="" type="button">
+                                Products
+                                <svg class="w-5 h-5 shrink-0 transition-transform" fill="currentColor"
+                                    viewbox="0 0 20 20">
+                                    <path clip-rule="evenodd"
+                                        d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06L10.53 12.5a.75.75 0 01-1.06 0L5.25 8.29a.75.75 0 01-.02-1.08z"
+                                        fill-rule="evenodd"></path>
+                                </svg>
+                            </button>
+                            <div class="mt-3 space-y-2 hidden" data-menu-acc-panel="">
+                                <a class="block text-fgFaded hover:underline" href="/products/vehicle-sharing">Vehicle
+                                    sharing software</a>
+                                <a class="block text-fgFaded hover:underline" href="/products/digital-rental">Digital
+                                    rental software</a>
+                                <a class="block text-fgFaded hover:underline" href="/products/ride-hailing">Ride-hailing
+                                    software</a>
+                                <a class="block text-fgFaded hover:underline" href="/products/marketplace">Vehicle
+                                    marketplace</a>
+                            </div>
+                        </li>
+                        <li class="py-4" data-menu-acc="">
+                            <button class="w-full flex items-center justify-between font-bold text-lg"
+                                data-menu-acc-btn="" type="button">
+                                Features
+                                <svg class="w-5 h-5 shrink-0 transition-transform" fill="currentColor"
+                                    viewbox="0 0 20 20">
+                                    <path clip-rule="evenodd"
+                                        d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06L10.53 12.5a.75.75 0 01-1.06 0L5.25 8.29a.75.75 0 01-.02-1.08z"
+                                        fill-rule="evenodd"></path>
+                                </svg>
+                            </button>
+                            <div class="mt-3 space-y-2 hidden" data-menu-acc-panel="">
+                                <a class="block text-fgFaded hover:underline" href="/top-features/rider-app">Rider
+                                    app</a>
+                                <a class="block text-fgFaded hover:underline"
+                                    href="/top-features/dashboard">Dashboard</a>
+                                <a class="block text-fgFaded hover:underline" href="/top-features/operator-app">Operator
+                                    app</a>
+                                <a class="block text-fgFaded hover:underline" href="/top-features/driver-app">Driver
+                                    app</a>
+                                <a class="block text-fgFaded hover:underline" href="/top-features/payments">Payments</a>
+                                <a class="block text-fgFaded hover:underline"
+                                    href="/top-features/connectivity">Connectivity</a>
+                                <a class="block text-fgFaded hover:underline"
+                                    href="/top-features/marketing">Marketing</a>
+                                <a class="block text-fgFaded hover:underline"
+                                    href="/top-features/analytics">Analytics</a>
+                                <a class="block text-fgFaded hover:underline"
+                                    href="/top-features/integrations">Integrations &amp; API</a>
+                            </div>
+                        </li>
+                        <li class="py-4"><a class="block font-bold text-lg" href="/customers">Customers</a></li>
+                        <li class="py-4"><a class="block font-bold text-lg" href="/resources">Resources</a></li>
+                        <li class="py-4"><a class="block font-bold text-lg" href="/pricing">Pricing</a></li>
+                    </ul>
+                    <div class="pt-6">
+                        <a class="accent-btn arrow-btn w-full block text-center" href="/ask">Request your demo</a>
+                    </div>
+                </nav>
+            </aside>
+        </div>
+    </nav>
+
+    <section class="pt-40 pb-20">
+        <div class="container flex flex-col gap-6 justify-center items-center">
+            <h1 class="text-fgFaded font-semibold uppercase">Pricing plans</h1>
+            <h2 class="font-bold text-center text-[4rem]">Transparent pricing</h2>
+            <p class="text-fgFaded text-[1.1rem] text-center">Unlimited rides, vehicles, drivers and users. Have some
+                questions or specific needs?
+                <a class="text-fg underline" href="/ask">
+                    Contact sales
+                </a>
+            </p>
+            <div class="mt-16 bg-bgDark flex flex-row gap-0">
+                <button data-price-tab="vehicle-sharing"
+                    class="mx-0 border-[1px] border-bgSubdark font-medium hover:bg-bgSubdark py-3 px-7">Vehicle
+                    sharing</button>
+                <button data-price-tab="digital-rental"
+                    class="mx-0 border-[1px] border-bgSubdark font-medium hover:bg-bgSubdark py-3 px-7">Digital
+                    rental</button>
+                <button data-price-tab="ride-hailing"
+                    class="mx-0 border-[1px] border-bgSubdark font-medium hover:bg-bgSubdark py-3 px-7">Ride-hailing</button>
+            </div>
+            <div class="w-full" data-price-tab-content="vehicle-sharing">
+                <div class="lg:px-20 py-6 grid-cols-1 lg:grid-cols-3 grid gap-4">
+                    <div class="rounded-xl border-[1px] space-y-2 border bg-bgDark border-bgSubdark p-8">
+                        <p class="font-semibold text-[1.6rem]">Basic</p>
+                        <p>starts at</p>
+                        <p class="font-semibold text-[1.8rem]">EUR 490/month</p>
+                        <div class="py-[0.5px] opacity-[0.1] w-[98%] bg-[#1a1a1a] !my-8"></div>
+                        <p class="text-fgFaded">White-label solution with your brand on it. Set your own customization
+                            and rules.</p>
+                        <button class="accent-btn arrow-btn !mt-8 text-[1.2rem] w-[98%]">Get started</button>
+                    </div>
+                    <div class="rounded-xl border-[1px] space-y-2 border border-bgSubdark bg-[#e0f8ea] p-8">
+                        <p class="font-semibold text-[1.6rem]">Standard</p>
+                        <p>starts at</p>
+                        <p class="font-semibold text-[1.8rem]">Contact us</p>
+                        <div class="py-[0.5px] opacity-[0.1] w-[98%] bg-[#1a1a1a] !my-8"></div>
+                        <p class="text-fgFaded">Basic + more integrations and a separate Operator app for your team.</p>
+                        <button class="accent-btn arrow-btn !mt-8 text-[1.2rem] w-[98%]">Get started</button>
+                    </div>
+                    <div class="rounded-xl border-[1px] space-y-2 border bg-[#b4edcb] border-bgSubdark p-8">
+                        <p class="font-semibold text-[1.6rem]">Premium</p>
+                        <p>starts at</p>
+                        <p class="font-semibold text-[1.8rem]">Contact us</p>
+                        <div class="py-[0.5px] opacity-[0.1] w-[98%] bg-[#1a1a1a] !my-8"></div>
+                        <p class="text-fgFaded">Standard + custom integrations, complete white-label, API access and
+                            priority support.</p>
+                        <button class="accent-btn arrow-btn !mt-8 text-[1.2rem] w-[98%]">Get started</button>
+                    </div>
+                </div>
+                <div class="px-20 my-16 space-y-5">
+                    <h2 class="font-bold text-[3rem]">Compare plans</h2>
+                    <p class="text-fgFaded">Just pick the plan that suits your needs and launch within days.</p>
+                </div>
+                <div class="w-full">
+                    <div class="lg:hidden visible sticky top-20">
+                        <div class="bg-bgDark font-semibold px-6 text-[1.2rem] py-4 z-10">
+                            Basic</div>
+                        <div class="bg-[#e0f8ea] font-semibold px-6 text-[1.2rem] py-4 z-10">
+                            Standard
+                        </div>
+                        <div class="bg-[#b4edcb] font-semibold px-6 text-[1.2rem] py-4 z-10">
+                            Premium</div>
+                    </div>
+
+                    <div class="grid grid-type-1 grid-cols-1 lg:grid-cols-[2fr_1fr_1fr_1fr] w-full">
+                        <div class="bg-transparent sticky top-0 z-10"></div>
+                        <div
+                            class="bg-bgDark font-semibold px-6 text-[1.2rem] py-4 sticky top-32 hidden lg:visible lg:top-20 z-10">
+                            Basic</div>
+                        <div
+                            class="bg-[#e0f8ea] font-semibold px-6 text-[1.2rem] py-4 sticky hidden lg:visible lg:top-20 z-10">
+                            Standard
+                        </div>
+                        <div
+                            class="bg-[#b4edcb] font-semibold px-6 text-[1.2rem] py-4 sticky hidden lg:visible lg:top-20 z-10">
+                            Premium</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">LAUNCH TIME</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">10 days</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">20 days</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Contact us</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">FLEET SIZE</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Up to 150 vehicles</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Up to 1,000 vehicles</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Up to 3,000 vehicles</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">DASHBOARD TO MANAGE OPERATIONS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">WHITE-LABEL MOBILE APPS FOR USERS (IOS,
+                            ANDROID)</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">MOBILE APPS FOR OPERATORS / EMPLOYEES (IOS,
+                            ANDROID)</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">SUPPORTED VEHICLE TYPES</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Scooters, bikes</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Scooters, bikes, mopeds, cars, multi-vehicle
+                        </div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">any</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">SUPPORTED IOT BRANDS</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Choose 1 of: Segway, Teltonika, Acton, Omni,
+                            Okai, Fitrider, Freego, Zimo, Marti, Comodule, Hongji, Yadea, Niu, NEXT, GeoTab, Acacus,
+                            INVERS, Velco, Navee, Vaimoo, Dunasys, 2hire</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Choose up to 3 of: Segway, Teltonika, Acton,
+                            Omni, Okai, Fitrider, Freego, Zimo, Marti, Comodule, Hongji, Yadea, Niu, NEXT, GeoTab,
+                            Acacus, INVERS, Velco, Navee, Vaimoo, Dunasys, 2hire</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">+1 custom integration included</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">INTEGRATED SMART OR MANUAL LOCKS</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Omni, Sentinel, Linka or code lock</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Choose up to 2 of: Omni, Sentinel, Linka, code
+                            lock</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">+1 custom integration included</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">DOCKING/CHARGING STATION SUPPORT</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Kuhmute, Duckt or Knot</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Kuhmute, Duckt and Knot</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">SUPPORTED PAYMENT PLATFORMS</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Stripe, Apple Pay, Google Pay, PayPal,
+                            Bancontact, iDeal, TWINT, Adyen, Klarna, Checkout, Hyperpay, MADA, STC Pay, Kushki,
+                            Flutterwave (incl. Mobile money), LiqPay, Bambora, Concord, Expressbank, Exezine, PUMB,
+                            Klix, First Atlantic bank, Thawani, Myfatoorah, Paysera, MAIB, Bancamiga, RozetkaPay,
+                            Braintree, Azericard, Atmos</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Stripe, Apple Pay, Google Pay, PayPal,
+                            Bancontact, iDeal, TWINT, Adyen, Klarna, Checkout, Hyperpay, MADA, STC Pay, Kushki,
+                            Flutterwave (incl. Mobile money), LiqPay, Bambora, Concord, Expressbank, Exezine, PUMB,
+                            Klix, First Atlantic bank, Thawani, Myfatoorah, Paysera, MAIB, Bancamiga, RozetkaPay,
+                            Braintree, Azericard, Atmos</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">+1 custom integration included</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">EMPLOYEE ROLE MANAGEMENT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ALERT NOTIFICATION SYSTEM</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">CUSTOMIZABLE TUTORIALS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">30+ CUSTOMIZABLE APP PARAMETERS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">MULTI-ACCOUNT SUPPORT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">MULTI-LANGUAGE SUPPORT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">MULTI-CURRENCY SUPPORT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">PAY-PER-RIDE OR TOPUP WALLET PAYMENT TYPE
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">BALANCE AUTO TOP-UP</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Auto-end the ride in case the vehicle is
+                            abandoned</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Auto-refunds of unsuccessful rides</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Pricing packages, Subscriptions and passes
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ADD-ONS (E.G. INSURANCE)</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Dynamic pricing</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">GROUP RIDES (UP TO 5 VEHICLES)</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">PRIVATE FLEETS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Task manager</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Damage reports</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">REALTIME FLEET DATA AND LOCATION HISTORY</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">RIDE, VEHICLE AND CUSTOMER MANAGEMENT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ZONE MANAGEMENT (PARKING, NO PARKING, paid
+                            parking, BONUS, SPEED LIMIT, NO-GO, REBALANCING)</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">HEATMAPS & ANALYTICS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">DATA EXPORT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ID/DRIVING LICENSE VERIFICATION</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">RESERVATION SYSTEM</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">REFERRAL PROGRAM</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">PUSH-NOTIFICATIONS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">PROMO CODES AND VOUCHERS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">AUTOMATED EMAIL MARKETING</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ONLINE CHAT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Corporate/business accounts</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Loyalty module</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ONLINE INVOICING SYSTEM (ADD-ON)</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">MDS/GBFS SUPPORT</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">up to 10 requests/min</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">up to 10 requests/min</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">API access (100k requests/month)</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">AI-powered vehicle inspection</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">SUPPORT (Online Meetings, Email, WhatsApp)
+                        </div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Up to 1,5h/month</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Up to 3h/month</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Dedicated (up to 8h/month)</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">NO "POWERED BY ATOM MOBILITY" BADGE</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+
+                        </div>
+
+                        <div class="bg-transparent sticky top-0 z-10 !bg-bg"></div>
+                        <div class="px-6 py-6 !bg-bg lg:hidden"></div>
+                        <div class="bg-bgDark font-semibold px-6 text-[1.2rem] py-4 sticky top-20 z-10 !bg-bgDark">Basic
+                        </div>
+                        <div class="px-6 py-6 flex  lg:hidden flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">EUR 390/month</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                        <div
+                            class="bg-[#e0f8ea] font-semibold px-6 text-[1.2rem] py-4 sticky top-20 z-10 !bg-[#e0f8ea]">
+                            Standard</div>
+                        <div class="px-6 py-6  lg:hidden flex flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">Contact us</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                        <div
+                            class="bg-[#b4edcb] font-semibold px-6 text-[1.2rem] py-4 sticky top-20 z-10 !bg-[#b4edcb]">
+                            Premium</div>
+                        <div class="px-6 lg:hidden py-6 flex flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">Contact us</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+
+                        <div class="px-6 py-6 hidden lg:visible !bg-bg"></div>
+                        <div class="px-6 py-6 flex hidden lg:visible flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">EUR 390/month</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                        <div class="px-6 py-6 flex hidden lg:visible flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">Contact us</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                        <div class="px-6 py-6 flex flex-col hidden lg:visible items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">Contact us</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full hidden" data-price-tab-content="digital-rental">
+                <div class="lg:px-20 py-6 grid-cols-1 lg:grid-cols-3 grid gap-4">
+                    <div class="rounded-xl border-[1px] space-y-2 border bg-bgDark border-bgSubdark p-8">
+                        <p class="font-semibold text-[1.6rem]">Basic</p>
+                        <p>starts at</p>
+                        <p class="font-semibold text-[1.8rem]">EUR 490/month</p>
+                        <div class="py-[0.5px] opacity-[0.1] w-[98%] bg-[#1a1a1a] !my-8"></div>
+                        <p class="text-fgFaded">White-label solution with your brand on it. Set your own customization
+                            and rules.</p>
+                        <button class="accent-btn arrow-btn !mt-8 text-[1.2rem] w-[98%]">Get started</button>
+                    </div>
+                    <div class="rounded-xl border-[1px] space-y-2 border border-bgSubdark bg-[#e0f8ea] p-8">
+                        <p class="font-semibold text-[1.6rem]">Standard</p>
+                        <p>starts at</p>
+                        <p class="font-semibold text-[1.8rem]">Contact us</p>
+                        <div class="py-[0.5px] opacity-[0.1] w-[98%] bg-[#1a1a1a] !my-8"></div>
+                        <p class="text-fgFaded">Basic + more integrations and a separate Operator app for your team.</p>
+                        <button class="accent-btn arrow-btn !mt-8 text-[1.2rem] w-[98%]">Get started</button>
+                    </div>
+                    <div class="rounded-xl border-[1px] space-y-2 border bg-[#b4edcb] border-bgSubdark p-8">
+                        <p class="font-semibold text-[1.6rem]">Premium</p>
+                        <p>starts at</p>
+                        <p class="font-semibold text-[1.8rem]">Contact us</p>
+                        <div class="py-[0.5px] opacity-[0.1] w-[98%] bg-[#1a1a1a] !my-8"></div>
+                        <p class="text-fgFaded">Standard + custom integrations, complete white-label, API access and
+                            priority support.</p>
+                        <button class="accent-btn arrow-btn !mt-8 text-[1.2rem] w-[98%]">Get started</button>
+                    </div>
+                </div>
+                <div class="px-20 my-16 space-y-5">
+                    <h2 class="font-bold text-[3rem]">Compare plans</h2>
+                    <p class="text-fgFaded">Just pick the plan that suits your needs and launch within days.</p>
+                </div>
+                <div class="w-full">
+                    <div class="lg:hidden visible sticky top-20">
+                        <div class="bg-bgDark font-semibold px-6 text-[1.2rem] py-4 z-10">
+                            Basic</div>
+                        <div class="bg-[#e0f8ea] font-semibold px-6 text-[1.2rem] py-4 z-10">
+                            Standard
+                        </div>
+                        <div class="bg-[#b4edcb] font-semibold px-6 text-[1.2rem] py-4 z-10">
+                            Premium</div>
+                    </div>
+
+                    <div class="grid grid-type-1 grid-cols-1 lg:grid-cols-[2fr_1fr_1fr_1fr] w-full">
+                        <div class="bg-transparent sticky top-0 z-10"></div>
+                        <div
+                            class="bg-bgDark font-semibold px-6 text-[1.2rem] py-4 sticky top-32 hidden lg:visible lg:top-20 z-10">
+                            Basic</div>
+                        <div
+                            class="bg-[#e0f8ea] font-semibold px-6 text-[1.2rem] py-4 sticky hidden lg:visible lg:top-20 z-10">
+                            Standard
+                        </div>
+                        <div
+                            class="bg-[#b4edcb] font-semibold px-6 text-[1.2rem] py-4 sticky hidden lg:visible lg:top-20 z-10">
+                            Premium</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">LAUNCH TIME</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">10 days</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">20 days</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Contact us</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">FLEET SIZE</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Up to 150 vehicles</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Up to 1,000 vehicles</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Up to 3,000 vehicles</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">DASHBOARD TO MANAGE OPERATIONS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">WHITE-LABEL MOBILE APPS FOR USERS (IOS,
+                            ANDROID)</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">MOBILE APPS FOR OPERATORS / EMPLOYEES (IOS,
+                            ANDROID)</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">SUPPORTED VEHICLE TYPES</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Scooters, bikes</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Scooters, bikes, mopeds, cars, multi-vehicle
+                        </div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">any</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">SUPPORTED IOT BRANDS</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Choose 1 of: Segway, Teltonika, Acton, Omni,
+                            Okai, Fitrider, Freego, Zimo, Marti, Comodule, Hongji, Yadea, Niu, NEXT, GeoTab, Acacus,
+                            INVERS, Velco, Navee, Vaimoo, Dunasys, 2hire</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Choose up to 3 of: Segway, Teltonika, Acton,
+                            Omni, Okai, Fitrider, Freego, Zimo, Marti, Comodule, Hongji, Yadea, Niu, NEXT, GeoTab,
+                            Acacus, INVERS, Velco, Navee, Vaimoo, Dunasys, 2hire</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">+1 custom integration included</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">INTEGRATED SMART OR MANUAL LOCKS</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Omni, Sentinel, Linka or code lock</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Choose up to 2 of: Omni, Sentinel, Linka, code
+                            lock</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">+1 custom integration included</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">DOCKING/CHARGING STATION SUPPORT</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Kuhmute, Duckt or Knot</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Kuhmute, Duckt and Knot</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">SUPPORTED PAYMENT PLATFORMS</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Stripe, Apple Pay, Google Pay, PayPal,
+                            Bancontact, iDeal, TWINT, Adyen, Klarna, Checkout, Hyperpay, MADA, STC Pay, Kushki,
+                            Flutterwave (incl. Mobile money), LiqPay, Bambora, Concord, Expressbank, Exezine, PUMB,
+                            Klix, First Atlantic bank, Thawani, Myfatoorah, Paysera, MAIB, Bancamiga, RozetkaPay,
+                            Braintree, Azericard, Atmos</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Stripe, Apple Pay, Google Pay, PayPal,
+                            Bancontact, iDeal, TWINT, Adyen, Klarna, Checkout, Hyperpay, MADA, STC Pay, Kushki,
+                            Flutterwave (incl. Mobile money), LiqPay, Bambora, Concord, Expressbank, Exezine, PUMB,
+                            Klix, First Atlantic bank, Thawani, Myfatoorah, Paysera, MAIB, Bancamiga, RozetkaPay,
+                            Braintree, Azericard, Atmos</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">+1 custom integration included</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">EMPLOYEE ROLE MANAGEMENT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ALERT NOTIFICATION SYSTEM</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">CUSTOMIZABLE TUTORIALS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">30+ CUSTOMIZABLE APP PARAMETERS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">MULTI-ACCOUNT SUPPORT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">MULTI-LANGUAGE SUPPORT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">MULTI-CURRENCY SUPPORT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">PAY-PER-RIDE OR TOPUP WALLET PAYMENT TYPE
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">BALANCE AUTO TOP-UP</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Auto-end the ride in case the vehicle is
+                            abandoned</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Auto-refunds of unsuccessful rides</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Pricing packages, Subscriptions and passes
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ADD-ONS (E.G. INSURANCE)</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Dynamic pricing</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">GROUP RIDES (UP TO 5 VEHICLES)</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">PRIVATE FLEETS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Task manager</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Damage reports</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">REALTIME FLEET DATA AND LOCATION HISTORY</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">RIDE, VEHICLE AND CUSTOMER MANAGEMENT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ZONE MANAGEMENT (PARKING, NO PARKING, paid
+                            parking, BONUS, SPEED LIMIT, NO-GO, REBALANCING)</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">HEATMAPS & ANALYTICS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">DATA EXPORT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ID/DRIVING LICENSE VERIFICATION</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">RESERVATION SYSTEM</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">REFERRAL PROGRAM</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">PUSH-NOTIFICATIONS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">PROMO CODES AND VOUCHERS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">AUTOMATED EMAIL MARKETING</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ONLINE CHAT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Corporate/business accounts</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Loyalty module</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ONLINE INVOICING SYSTEM (ADD-ON)</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">MDS/GBFS SUPPORT</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">up to 10 requests/min</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">up to 10 requests/min</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">API access (100k requests/month)</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+                        </div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">AI-powered vehicle inspection</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">SUPPORT (Online Meetings, Email, WhatsApp)
+                        </div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Up to 1,5h/month</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Up to 3h/month</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Dedicated (up to 8h/month)</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">NO "POWERED BY ATOM MOBILITY" BADGE</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" />
+
+                        </div>
+
+                        <div class="bg-transparent sticky top-0 z-10 !bg-bg"></div>
+                        <div class="px-6 py-6 !bg-bg lg:hidden"></div>
+                        <div class="bg-bgDark font-semibold px-6 text-[1.2rem] py-4 sticky top-20 z-10 !bg-bgDark">Basic
+                        </div>
+                        <div class="px-6 py-6 flex  lg:hidden flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">EUR 390/month</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                        <div
+                            class="bg-[#e0f8ea] font-semibold px-6 text-[1.2rem] py-4 sticky top-20 z-10 !bg-[#e0f8ea]">
+                            Standard</div>
+                        <div class="px-6 py-6  lg:hidden flex flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">Contact us</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                        <div
+                            class="bg-[#b4edcb] font-semibold px-6 text-[1.2rem] py-4 sticky top-20 z-10 !bg-[#b4edcb]">
+                            Premium</div>
+                        <div class="px-6 lg:hidden py-6 flex flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">Contact us</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+
+                        <div class="px-6 py-6 hidden lg:visible !bg-bg"></div>
+                        <div class="px-6 py-6 flex hidden lg:visible flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">EUR 390/month</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                        <div class="px-6 py-6 flex hidden lg:visible flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">Contact us</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                        <div class="px-6 py-6 flex flex-col hidden lg:visible items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">Contact us</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full hidden" data-price-tab-content="ride-hailing">
+                <div class="lg:px-20 py-6 grid-cols-1 lg:grid-cols-3 grid gap-4">
+                    <div class="rounded-xl border-[1px] space-y-2 border bg-bgDark border-bgSubdark p-8">
+                        <p class="font-semibold text-[1.6rem]">Basic</p>
+                        <p>starts at</p>
+                        <p class="font-semibold text-[1.8rem]">EUR 390/month</p>
+                        <div class="py-[0.5px] opacity-[0.1] w-[98%] bg-[#1a1a1a] !my-8"></div>
+                        <p class="text-fgFaded">White-label solution with your brand on it. Set your own customization
+                            and rules. Unlimited drivers and customers.</p>
+                        <button class="accent-btn arrow-btn !mt-8 text-[1.2rem] w-[98%]">Get started</button>
+                    </div>
+                    <div class="rounded-xl border-[1px] space-y-2 border border-bgSubdark bg-[#e0f8ea] p-8">
+                        <p class="font-semibold text-[1.6rem]">Standard</p>
+                        <p>starts at</p>
+                        <p class="font-semibold text-[1.8rem]">Contact us</p>
+                        <div class="py-[0.5px] opacity-[0.1] w-[98%] bg-[#1a1a1a] !my-8"></div>
+                        <p class="text-fgFaded">Basic + complete white-label, business/corporate account dashboard and
+                            more support.</p>
+                        <button class="accent-btn arrow-btn !mt-8 text-[1.2rem] w-[98%]">Get started</button>
+                    </div>
+                    <div class="rounded-xl border-[1px] space-y-2 border bg-[#b4edcb] border-bgSubdark p-8">
+                        <p class="font-semibold text-[1.6rem]">Premium</p>
+                        <p>starts at</p>
+                        <p class="font-semibold text-[1.8rem]">Contact us</p>
+                        <div class="py-[0.5px] opacity-[0.1] w-[98%] bg-[#1a1a1a] !my-8"></div>
+                        <p class="text-fgFaded">Standard + API access and priority support.</p>
+                        <button class="accent-btn arrow-btn !mt-8 text-[1.2rem] w-[98%]">Get started</button>
+                    </div>
+                </div>
+                <div class="px-20 my-16 space-y-5">
+                    <h2 class="font-bold text-[3rem]">Compare plans</h2>
+                    <p class="text-fgFaded">Just pick the plan that suits your needs and launch within days.</p>
+                </div>
+                <div class="w-full">
+                    <div class="lg:hidden visible sticky top-20">
+                        <div class="bg-bgDark font-semibold px-6 text-[1.2rem] py-4 z-10">
+                            Basic</div>
+                        <div class="bg-[#e0f8ea] font-semibold px-6 text-[1.2rem] py-4 z-10">
+                            Standard
+                        </div>
+                        <div class="bg-[#b4edcb] font-semibold px-6 text-[1.2rem] py-4 z-10">
+                            Premium</div>
+                    </div>
+
+                    <div class="grid grid-type-1 grid-cols-1 lg:grid-cols-[2fr_1fr_1fr_1fr] w-full">
+                        <div class="bg-transparent sticky top-0 z-10"></div>
+                        <div
+                            class="bg-bgDark font-semibold px-6 text-[1.2rem] py-4 sticky top-32 hidden lg:visible lg:top-20 z-10">
+                            Basic</div>
+                        <div
+                            class="bg-[#e0f8ea] font-semibold px-6 text-[1.2rem] py-4 sticky hidden lg:visible lg:top-20 z-10">
+                            Standard
+                        </div>
+                        <div
+                            class="bg-[#b4edcb] font-semibold px-6 text-[1.2rem] py-4 sticky hidden lg:visible lg:top-20 z-10">
+                            Premium</div>
+
+
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">LAUNCH TIME</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">10 days</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">20 days</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">20 days</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">DASHBOARD TO MANAGE OPERATIONS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">WHITE-LABEL MOBILE APPS FOR USERS (IOS,
+                            ANDROID)</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">MOBILE APPS FOR DRIVERS (IOS, ANDROID)</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">White-labeling of driver app</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">SUPPORTED PAYMENT METHODS</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Stripe, Apple Pay, Google Pay, PayPal,
+                            Bancontact, iDeal, TWINT, Adyen, Klarna, Checkout, Hyperpay, MADA, STC Pay, Kushki,
+                            Flutterwave (incl. Mobile money), LiqPay, Bambora, Concord, Expressbank, Exezine, PUMB,
+                            Klix, First Atlantic bank, Thawani, Myfatoorah, Paysera, MAIB, Bancamiga, RozetkaPay,
+                            Braintree, Azericard, Atmos</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Cash, Stripe, Apple Pay, Google Pay, PayPal,
+                            Bancontact, iDeal, TWINT, Adyen, Klarna, Checkout, Hyperpay, MADA, STC Pay, Kushki,
+                            Flutterwave (incl. Mobile money), LiqPay, Bambora, Concord, Expressbank, Exezine, PUMB,
+                            Klix, First Atlantic bank, Thawani, Myfatoorah, Paysera, MAIB, Bancamiga, RozetkaPay,
+                            Braintree, Azericard, Atmos</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Cash, Stripe, Apple Pay, Google Pay, PayPal,
+                            Bancontact, iDeal, TWINT, Adyen, Klarna, Checkout, Hyperpay, MADA, STC Pay, Kushki,
+                            Flutterwave (incl. Mobile money), LiqPay, Bambora, Concord, Expressbank, Exezine, PUMB,
+                            Klix, First Atlantic bank, Thawani, Myfatoorah, Paysera, MAIB, Bancamiga, RozetkaPay,
+                            Braintree, Azericard, Atmos</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">30+ CUSTOMIZABLE APP PARAMETERS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Web-based dispatch system</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">IN-APP PAYMENTS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Cash payments</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">PAY-PER-RIDE OR TOP-UP WALLET PAYMENT TYPE
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Multi-account/city support</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">MULTI-LANGUAGE SUPPORT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">MULTI-CURRENCY SUPPORT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">SCHEDULED AND ON-DEMAND RIDES</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">DYNAMIC PRICING</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">AUTO-CANCELATION AND AUTO-REFUND OF
+                            UNSUCCESSFUL RIDES</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">REAL-TIME DRIVER DATA AND LOCATION HISTORY
+                        </div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">RIDE, DRIVER AND CUSTOMER MANAGEMENT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Employee role management</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Pricing management</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Operational zone management</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">HEATMAPS & ANALYTICS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">DATA EXPORT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">REFERRAL PROGRAM</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">PUSH-NOTIFICATIONS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">PROMO CODES AND VOUCHERS</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">AUTOMATED EMAIL MARKETING</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ONLINE CHAT</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Corporate/business accounts</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">API access (100k requests/month)</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">-</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">ONLINE INVOICING SYSTEM (ADD-ON)</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">SUPPORT (Online Meetings, Email, WhatsApp)
+                        </div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Up to 1,5h/month</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Up to 3h/month</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Up to 5h/month</div>
+
+                        <div class="px-6 py-4 font-semibold text-fgFaded">No “Powered by ATOM Mobility” badge</div>
+                        <div class="px-6 py-4 font-semibold text-fgFaded">Optional</div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+                        <div class="px-6 py-4 flex items-center justify-center"><img
+                                src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg"
+                                class="w-6 h-6" /></div>
+
+                        <div class="bg-transparent sticky top-0 z-10 !bg-bg"></div>
+                        <div class="px-6 py-6 !bg-bg lg:hidden"></div>
+                        <div class="bg-bgDark font-semibold px-6 text-[1.2rem] py-4 sticky top-20 z-10 !bg-bgDark">Basic
+                        </div>
+                        <div class="px-6 py-6 flex  lg:hidden flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">EUR 390/month</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                        <div
+                            class="bg-[#e0f8ea] font-semibold px-6 text-[1.2rem] py-4 sticky top-20 z-10 !bg-[#e0f8ea]">
+                            Standard</div>
+                        <div class="px-6 py-6  lg:hidden flex flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">Contact us</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                        <div
+                            class="bg-[#b4edcb] font-semibold px-6 text-[1.2rem] py-4 sticky top-20 z-10 !bg-[#b4edcb]">
+                            Premium</div>
+                        <div class="px-6 lg:hidden py-6 flex flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">Contact us</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+
+                        <div class="px-6 py-6 hidden lg:visible !bg-bg"></div>
+                        <div class="px-6 py-6 flex hidden lg:visible flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">EUR 390/month</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                        <div class="px-6 py-6 flex hidden lg:visible flex-col items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">Contact us</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                        <div class="px-6 py-6 flex flex-col hidden lg:visible items-start gap-2 !bg-bg">
+                            <div class="text-sm text-neutral-500">starts at</div>
+                            <div class="text-2xl font-semibold">Contact us</div>
+                            <button class="accent-btn arrow-btn mt-2">Contact sales</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bg-bgDark py-20">
+        <div class="container grid grid-cols-1 lg:grid-cols-2">
+            <div class="space-y-4 lg:sticky lg:mb-0 mb-12 lg:top-32 h-min">
+                <div class="uppercase text-fgFaded font-medium">
+                    faq
+                </div>
+                <div class="font-semibold text-[2.8rem]">Common pricing questions</div>
+                <p class="text-fgFaded">If you can’t find the answers you need, contact us.</p>
+                <button class="accent-btn !mt-6 arrow-btn">
+                    <a href="/ask">
+                        Contact us
+                    </a>
+                </button>
+            </div>
+            <style>
+                .faq-open {
+                    transition: box-shadow 0.2s;
+                }
+
+                .faq-item {
+                    overflow: hidden;
+                    border-radius: 0.75rem;
+                    background: var(--bg, #fff);
+                    box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.03);
+                    transition: box-shadow 0.2s;
+                }
+
+                .faq-header {
+                    cursor: pointer;
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: space-between;
+                    align-items: center;
+                    width: 100%;
+                    padding: 1.5rem;
+                    border-radius: 0.75rem;
+                    background: inherit;
+                    min-height: 3.5rem;
+                }
+
+                .faq-content {
+                    max-height: 0;
+                    opacity: 0;
+                    padding: 0 1.5rem;
+                    transition: max-height 0.35s cubic-bezier(.4, 0, .2, 1), opacity 0.25s, padding-bottom 0.35s;
+                    overflow: hidden;
+                }
+
+                .faq-item.open .faq-content {
+                    max-height: 500px;
+                    opacity: 1;
+                    padding-bottom: 1.5rem;
+                }
+
+                .faq-svg {
+                    transition: transform 0.3s;
+                }
+
+                .faq-item.open .faq-svg {
+                    transform: rotate(45deg);
+                }
+            </style>
+            <div class="flex flex-col gap-6" id="faq-list">
+                <div class="faq-item faq-open w-full bg-bg">
+                    <div class="faq-header">
+                        <p class="font-semibold text-xl">Will I have my own app?</p>
+                        <svg width="100%" height="100%" class="h-8 w-8 faq-svg" viewBox="0 0 32 32" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-content text-fgFaded">
+                        Certainly! We will customize your app in line with your brand and you can choose from 30+
+                        parameters when setting up the platform.
+                    </div>
+                </div>
+                <div class="faq-item w-full bg-bg">
+                    <div class="faq-header">
+                        <p class="font-semibold text-xl">How long does it take to launch the platform?</p>
+                        <svg width="100%" height="100%" class="h-8 w-8 faq-svg" viewBox="0 0 32 32" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-content text-fgFaded">
+                        Depending on the complexity of your requirements, we can deliver your platform in 20 days or
+                        less.
+                    </div>
+                </div>
+                <div class="faq-item w-full bg-bg">
+                    <div class="faq-header">
+                        <p class="font-semibold text-xl">How do you charge for the ATOM platform?</p>
+                        <svg width="100%" height="100%" class="h-8 w-8 faq-svg" viewBox="0 0 32 32" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-content text-fgFaded">
+                        We charge a one-time set-up fee upfront and then monthly for the requested rides or vehicles
+                        connected via the platform. The rates decrease as the number of rides/vehicles goes up. We have
+                        several tiers available.
+                    </div>
+                </div>
+                <div class="faq-item w-full bg-bg">
+                    <div class="faq-header">
+                        <p class="font-semibold text-xl">Can I get a discounted rate if my app serves a high amount of
+                            rides?</p>
+                        <svg width="100%" height="100%" class="h-8 w-8 faq-svg" viewBox="0 0 32 32" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-content text-fgFaded">
+                        We have a dynamic pricing model, and our monthly fee depends on the number of rides your clients
+                        complete or amount of vehicles connected. The more they ride, the less you pay! For more details
+                        contact our sales team.
+                    </div>
+                </div>
+                <div class="faq-item w-full bg-bg">
+                    <div class="faq-header">
+                        <p class="font-semibold text-xl">Can I change my plan later?</p>
+                        <svg width="100%" height="100%" class="h-8 w-8 faq-svg" viewBox="0 0 32 32" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-content text-fgFaded">
+                        Absolutely! You can upgrade your subscription plan at any time. You will simply have to pay the
+                        difference between set up fees of the plans if you are switching to a higher plan.
+                    </div>
+                </div>
+                <div class="faq-item w-full bg-bg">
+                    <div class="faq-header">
+                        <p class="font-semibold text-xl">Do you have feature X?</p>
+                        <svg width="100%" height="100%" class="h-8 w-8 faq-svg" viewBox="0 0 32 32" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-content text-fgFaded">
+                        Most probably we have all the features you can imagine because we have been building this
+                        platform for more than 5 years now. If there is a specific feature which is critical for you,
+                        reach out to our sales team to discuss it.
+                    </div>
+                </div>
+                <div class="faq-item w-full bg-bg">
+                    <div class="faq-header">
+                        <p class="font-semibold text-xl">SLA</p>
+                        <svg width="100%" height="100%" class="h-8 w-8 faq-svg" viewBox="0 0 32 32" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-content text-fgFaded">
+                        We can guarantee a 99.8% or higher uptime.
+                    </div>
+                </div>
+                <div class="faq-item w-full bg-bg">
+                    <div class="faq-header">
+                        <p class="font-semibold text-xl">Contract duration</p>
+                        <svg width="100%" height="100%" class="h-8 w-8 faq-svg" viewBox="0 0 32 32" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-content text-fgFaded">
+                        Most of our contracts are for 12-24 months with flexible opt-out and extension options.
+                    </div>
+                </div>
+                <div class="faq-item w-full bg-bg">
+                    <div class="faq-header">
+                        <p class="font-semibold text-xl">What vehicles can I use?</p>
+                        <svg width="100%" height="100%" class="h-8 w-8 faq-svg" viewBox="0 0 32 32" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-content text-fgFaded">
+                        Anything from scooters to bikes, cars, forklifts, golf carts, and even jet skis. You can launch
+                        your app with one type of vehicle and then introduce more types, such as cars and scooters, or
+                        even expand into a superapp.
+                    </div>
+                </div>
+                <div class="faq-item w-full bg-bg">
+                    <div class="faq-header">
+                        <p class="font-semibold text-xl">Can you recommend specific hardware/vehicles?</p>
+                        <svg width="100%" height="100%" class="h-8 w-8 faq-svg" viewBox="0 0 32 32" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-content text-fgFaded">
+                        Sure! We can recommend and refer to hardware manufacturers based on your requirements. You can
+                        look at our blog posts and Vehicle marketplace page covering the most popular vehicle models.
+                    </div>
+                </div>
+                <div class="faq-item w-full bg-bg">
+                    <div class="faq-header">
+                        <p class="font-semibold text-xl">What type of customer support do you provide?</p>
+                        <svg width="100%" height="100%" class="h-8 w-8 faq-svg" viewBox="0 0 32 32" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M25.3333 15.667V16.3336C25.3333 16.7018 25.0349 17.0003 24.6667 17.0003H17V24.667C17 25.0351 16.7015 25.3336 16.3333 25.3336H15.6667C15.2985 25.3336 15 25.0351 15 24.667V17.0003H7.3333C6.96511 17.0003 6.66663 16.7018 6.66663 16.3336V15.667C6.66663 15.2988 6.96511 15.0003 7.3333 15.0003H15V7.33365C15 6.96546 15.2985 6.66699 15.6667 6.66699H16.3333C16.7015 6.66699 17 6.96546 17 7.33365V15.0003H24.6667C25.0349 15.0003 25.3333 15.2988 25.3333 15.667Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-content text-fgFaded">
+                        Our commitment is to ensure our customers are always satisfied. You can easily book as many
+                        calls as needed with our open calendar system, ensuring direct access to our team. We respond to
+                        emails within minutes—or at most, a few hours—and we offer an online WhatsApp chat for real-time
+                        assistance.
+                    </div>
+                </div>
+            </div>
+            <script>
+                // Скрипт для FAQ
+                document.addEventListener('DOMContentLoaded', function () {
+                    const faqList = document.getElementById('faq-list');
+                    if (!faqList) return;
+                    // Изначально все закрыты
+                    faqList.querySelectorAll('.faq-item').forEach(item => {
+                        item.classList.remove('open');
+                    });
+                    faqList.querySelectorAll('.faq-header').forEach(header => {
+                        header.addEventListener('click', function () {
+                            const item = this.closest('.faq-item');
+                            if (!item) return;
+                            item.classList.toggle('open');
+                        });
+                    });
+                });
+            </script>
+        </div>
+        </div>
+    </section>
+
+
+    <section class="py-20 bg-accentDark">
+        <div class="container flex flex-col justify-center items-center text-bg gap-12">
+            <h3 class="font-bold text-center text-[3rem] max-w-[700px]">Launch your mobility platform in 20 days!</h3>
+            <p class="max-w-[700px] text-[1.1rem] text-center">Multi-vehicle. Scalable. Proven.</p>
+            <div class="accent-btn arrow-btn -mt-8">Request your demo</div>
+        </div>
+    </section>
+    <section class="bg-bgDark py-20">
+        <div class="container flex flex-row justify-between items-center flex-wrap">
+            <div class="space-y-6">
+                <h2 class="font-bold text-[2rem]">Try out ATOM demo app</h2>
+                <p class="text-fgFaded">Use test credentials to log in - Phone number: +1 123123123, Code: 777777</p>
+            </div>
+            <div class="flex flex-row gap-12 lg:mt-0 mt-8">
+                <img class="lg:w-[200px] w-[calc(50%-1.5rem)] object-cover"
+                    src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/643e2b8db5017645621789fe_App%20Store.webp" />
+                <img class="lg:w-[200px] w-[calc(50%-1.5rem)] object-cover"
+                    src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/643e2b90547b8c0196cbd93a_Play%20Store.webp" />
+            </div>
+        </div>
+    </section>
+    <footer class="pt-[6rem] pb-8 bg-bg">
+        <div class="container grid grid-cols-2 lg:gap-0 gap-y-10 lg:grid-cols-6">
+            <!-- Products -->
+            <ul class="flex flex-col gap-4">
+                <li class="font-bold mb-2 uppercase">Products</li>
+                <li><a class="hover:underline text-fgFaded" href="/products/vehicle-sharing">Vehicle sharing
+                        software</a></li>
+                <li><a class="hver:underline text-fgFaded" href="/products/digital-rental">Digital rental software</a>
+                </li>
+                <li><a class="hover:underline text-fgFaded" href="/products/ride-hailing">Ride-hailing software</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/products/marketplace">Vehicle marketplace</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/pricing">Pricing</a></li>
+            </ul>
+            <!-- Features -->
+            <ul class="flex flex-col gap-4">
+                <li class="font-bold mb-2 uppercase">Features</li>
+                <li><a class="hover:underline text-fgFaded" href="/features/rider-app">Rider app</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/features/dashboard">Dashboard</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/features/operator-app">Operator app</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/features/driver-app">Driver app</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/features">View all features</a></li>
+            </ul>
+            <!-- Use Cases -->
+            <ul class="flex flex-col gap-4">
+                <li class="font-bold mb-2 uppercase">Use Cases</li>
+                <li><a class="hover:underline text-fgFaded" href="/use-cases/car-sharing">Car sharing software</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/use-cases/scooter-sharing">Scooter sharing
+                        software</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/use-cases/bike-sharing">Bike sharing software</a>
+                </li>
+                <li><a class="hover:underline text-fgFaded" href="/use-cases/moped-sharing">Moped sharing software</a>
+                </li>
+                <li><a class="hover:underline text-fgFaded" href="/use-cases">View all use cases</a></li>
+            </ul>
+            <!-- Why ATOM -->
+            <ul class="flex flex-col gap-4">
+                <li class="font-bold mb-2 uppercase">Why ATOM</li>
+                <li><a class="hover:underline text-fgFaded" href="/about">About us</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/customers">Customer stories</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/why-choose-atom">Why choose ATOM</a></li>
+                <li><a class="hover:underline text-fgFaded"
+                        href="https://www.capterra.com/p/191181/ATOM-Mobility/reviews/" rel="noopener"
+                        target="_blank">Capterra reviews</a></li>
+            </ul>
+            <!-- Resources -->
+            <ul class="flex flex-col gap-4">
+                <li class="font-bold mb-2 uppercase">Resources</li>
+                <li><a class="hover:underline text-fgFaded" href="/blog">Blog</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/academy">ATOM Academy</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/hub">HUB</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/faq">FAQs</a></li>
+            </ul>
+            <!-- Connect -->
+            <ul class="flex flex-col gap-4">
+                <li class="font-bold mb-2 uppercase">Connect</li>
+                <li><a class="hover:underline text-fgFaded"
+                        href="mailto:support@atommobility.com">support@atommobility.com</a></li>
+                <li><a class="hover:underline text-fgFaded" href="https://www.linkedin.com/company/atom-mobility/"
+                        rel="noopener" target="_blank">LinkedIn</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/ask">Contact us</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/careers">Careers</a></li>
+                <button class="accent-btn arrow-btn">Request your demo</button>
+            </ul>
+        </div>
+        <div class="container">
+            <hr class="w-full my-6 h-1px bg-fgFaded" />
+            <div class="flex lg:flex-row justify-between items-start lg:items-center flex-col">
+                <div class="gap-4 flex lg:flex-row flex-col lg:mb-0 mb-6 items-start lg:items-center">
+                    <img class="w-60" src="./assets/main/logo.svg" />
+                    <p class="w-64 font-medium text-fgFaded">We empower entrepreneurs to launch &amp; scale mobility
+                        platforms.</p>
+                </div>
+                <div class="flex lg:flex-row flex-col items-start lg:items-center gap-6">
+                    <span class="text-fgFaded font-medium hover:text-accent">
+                        Cookie policy
+                    </span>
+                    <span class="text-fgFaded font-medium hover:text-accent">
+                        Data processing agreement
+                    </span>
+                    <span class="text-fgFaded font-medium hover:text-accent">
+                        © 2025 ATOM Mobility
+                    </span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="/js/script.js"></script>
+    <script>
+        // --- ТАБЫ ПРАЙСА ---
+        document.addEventListener('DOMContentLoaded', function () {
+            const tabs = document.querySelectorAll('[data-price-tab]');
+            const contents = document.querySelectorAll('[data-price-tab-content]');
+            function activateTab(tabName) {
+                tabs.forEach(btn => {
+                    if (btn.getAttribute('data-price-tab') === tabName) {
+                        btn.classList.add('border-accent', '!bg-accent', 'text-bg');
+                        btn.classList.remove('border-bgSubdark', 'bg-bgDark', 'text-fg');
+                    } else {
+                        btn.classList.remove('border-accent', '!bg-accent', 'text-bg');
+                        btn.classList.add('border-bgSubdark', 'bg-bgDark', 'text-fg');
+                    }
+                });
+                contents.forEach(c => {
+                    c.classList.add('transition')
+                    if (c.getAttribute('data-price-tab-content') === tabName) {
+                        setTimeout(() => {
+                            c.classList.remove('hidden');
+                            setTimeout(() => {
+                                c.classList.remove('opacity-0');
+                            }, 100);
+                        }, 50);
+                    } else {
+                        c.classList.add('opacity-0');
+                        setTimeout(() => {
+                            c.classList.add('hidden')
+                        }, 100);
+                    }
+                });
+            }
+            tabs.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    activateTab(btn.getAttribute('data-price-tab'));
+                });
+            });
+            activateTab('vehicle-sharing');
+        });
+    </script>
+</body>
+
+</html>

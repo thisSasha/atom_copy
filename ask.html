@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <!-- Подключённые данные -->
+    <link href="/assets/main/favicon.png" rel="icon" type="image/png" />
+    <link href="/assets/fonts/satoshi/style.css" rel="stylesheet" />
+    <link href="/css/style.css" rel="stylesheet" />
+    <!-- Цвета -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Satoshi', 'sans-serif']
+                    },
+                    colors: {
+                        accent: '#26D586',
+                        accentLight: '#7de1aa',
+                        accentDark: '#173C32',
+                        fg: '#000000',
+                        fgFaded: '#696664',
+                        bg: '#FFFFFF',
+                        bgSubdark: '#EAE5DE',
+                        bgDark: '#F7F5F2',
+                        dots: '#B2B2B2'
+                    },
+                }
+            }
+        }
+    </script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>ATOM Mobility | Technology for shared mobility</title>
+</head>
+
+<body class="bg-bg text-fg selection:bg-accent selection:text-white">
+    <nav class="fixed z-[120] left-0 top-0 w-full bg-bg border-b border-bgDark">
+        <div class="container relative">
+            <div class="flex justify-between items-center lg:py-[20px] py-4">
+                <a class="shrink-0" href="/">
+                    <img alt="ATOM Mobility Logo" class="w-[160px]" src="/assets/main/logo.svg" />
+                </a>
+                <ul class="hidden lg:flex flex-row justify-center items-stretch [&amp;&gt;li]:cursor-pointer">
+                    <li class="px-5 font-medium lg:-my-[20px] lg:py-[20px]" data-submenu="products">Products</li>
+                    <li class="px-5 font-medium lg:-my-[20px] lg:py-[20px]" data-submenu="features">Features</li>
+                    <li class="px-5 font-medium lg:-my-[20px] lg:py-[20px]">Customers</li>
+                    <li class="px-5 font-medium lg:-my-[20px] lg:py-[20px]">Resources</li>
+                    <li class="pl-5 font-medium lg:-my-[20px] lg:py-[20px]"><a href="/pricing">Pricing</a></li>
+                </ul>
+                <div class="hidden lg:block">
+                    <div class="accent-btn arrow-btn">Request your demo</div>
+                </div>
+                <button aria-expanded="false" aria-label="Open menu"
+                    class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white/90 shadow border border-bgDark"
+                    data-menu-toggle="" type="button">
+                    <span class="sr-only">Open menu</span>
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+                        <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div class="invisible opacity-0 pointer-events-none transition-opacity duration-300 ease-out absolute left-0 right-0 top-[100%] bg-bg border-t border-bgDark/60 shadow-[0_22px_38px_-18px_rgba(0,0,0,0.22)]"
+            data-submenu-panel="" id="desktop-submenu">
+            <div class="container">
+                <div class="transition-opacity duration-300 ease-out" data-submenu-inner=""></div>
+            </div>
+        </div>
+        <div aria-hidden="true" class="fixed inset-0 z-[200] hidden" data-menu="">
+            <div class="absolute inset-0 bg-black/40" data-menu-backdrop=""></div>
+            <aside
+                class="absolute right-0 top-0 h-full w-[92vw] max-w-[26rem] bg-bg shadow-xl translate-x-full transition-transform duration-300 will-change-transform flex flex-col"
+                data-menu-panel="">
+                <div class="flex items-center justify-between p-4 border-b border-bgDark/60">
+                    <img alt="ATOM Mobility Logo" class="w-[120px]" src="/assets/main/logo.svg" />
+                    <button aria-label="Close menu"
+                        class="w-9 h-9 inline-flex items-center justify-center rounded-full bg-bgDark/60 hover:bg-bgSubdark"
+                        data-menu-close="" type="button">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+                            <path d="M6 18L18 6M6 6l12 12" stroke-linecap="round"></path>
+                        </svg>
+                    </button>
+                </div>
+                <nav class="p-4 overflow-y-auto">
+                    <ul class="flex flex-col divide-y divide-bgDark/80">
+                        <li class="py-4" data-menu-acc="">
+                            <button class="w-full flex items-center justify-between font-bold text-lg"
+                                data-menu-acc-btn="" type="button">
+                                Products
+                                <svg class="w-5 h-5 shrink-0 transition-transform" fill="currentColor"
+                                    viewbox="0 0 20 20">
+                                    <path clip-rule="evenodd"
+                                        d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06L10.53 12.5a.75.75 0 01-1.06 0L5.25 8.29a.75.75 0 01-.02-1.08z"
+                                        fill-rule="evenodd"></path>
+                                </svg>
+                            </button>
+                            <div class="mt-3 space-y-2 hidden" data-menu-acc-panel="">
+                                <a class="block text-fgFaded hover:underline" href="/products/vehicle-sharing">Vehicle
+                                    sharing software</a>
+                                <a class="block text-fgFaded hover:underline" href="/products/digital-rental">Digital
+                                    rental software</a>
+                                <a class="block text-fgFaded hover:underline" href="/products/ride-hailing">Ride-hailing
+                                    software</a>
+                                <a class="block text-fgFaded hover:underline" href="/products/marketplace">Vehicle
+                                    marketplace</a>
+                            </div>
+                        </li>
+                        <li class="py-4" data-menu-acc="">
+                            <button class="w-full flex items-center justify-between font-bold text-lg"
+                                data-menu-acc-btn="" type="button">
+                                Features
+                                <svg class="w-5 h-5 shrink-0 transition-transform" fill="currentColor"
+                                    viewbox="0 0 20 20">
+                                    <path clip-rule="evenodd"
+                                        d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06L10.53 12.5a.75.75 0 01-1.06 0L5.25 8.29a.75.75 0 01-.02-1.08z"
+                                        fill-rule="evenodd"></path>
+                                </svg>
+                            </button>
+                            <div class="mt-3 space-y-2 hidden" data-menu-acc-panel="">
+                                <a class="block text-fgFaded hover:underline" href="/top-features/rider-app">Rider
+                                    app</a>
+                                <a class="block text-fgFaded hover:underline"
+                                    href="/top-features/dashboard">Dashboard</a>
+                                <a class="block text-fgFaded hover:underline" href="/top-features/operator-app">Operator
+                                    app</a>
+                                <a class="block text-fgFaded hover:underline" href="/top-features/driver-app">Driver
+                                    app</a>
+                                <a class="block text-fgFaded hover:underline" href="/top-features/payments">Payments</a>
+                                <a class="block text-fgFaded hover:underline"
+                                    href="/top-features/connectivity">Connectivity</a>
+                                <a class="block text-fgFaded hover:underline"
+                                    href="/top-features/marketing">Marketing</a>
+                                <a class="block text-fgFaded hover:underline"
+                                    href="/top-features/analytics">Analytics</a>
+                                <a class="block text-fgFaded hover:underline"
+                                    href="/top-features/integrations">Integrations &amp; API</a>
+                            </div>
+                        </li>
+                        <li class="py-4"><a class="block font-bold text-lg" href="/customers">Customers</a></li>
+                        <li class="py-4"><a class="block font-bold text-lg" href="/resources">Resources</a></li>
+                        <li class="py-4"><a class="block font-bold text-lg" href="/pricing">Pricing</a></li>
+                    </ul>
+                    <div class="pt-6">
+                        <a class="accent-btn arrow-btn w-full block text-center" href="/ask">Request your demo</a>
+                    </div>
+                </nav>
+            </aside>
+        </div>
+    </nav>
+
+    <section class="pt-20 overflow-hidden">
+        <div class="container grid grid-cols-1 lg:grid-cols-2 overflow-visible">
+            <div class="bg-bg pt-20 space-y-6 pr-12 pb-20">
+                <p class="text-fgFaded uppercase font-semibold">contact us</p>
+                <h1 class="text-5xl font-bold">Contact us to learn more</h1>
+                <p class="text-fgFaded">We reply within 1 working day.</p>
+                <input type="text"
+                    class="w-full px-5 py-3 rounded-xl border border-[#eae5de] outline-0 focus:border-[#3898ec] focus:outline focus:outline-1 focus:outline-[#26d586] focus:outline-offset-0"
+                    placeholder="Enter you full name＊">
+                <input type="text"
+                    class="w-full px-5 py-3 rounded-xl border border-[#eae5de] outline-0 focus:border-[#3898ec] focus:outline focus:outline-1 focus:outline-[#26d586] focus:outline-offset-0"
+                    placeholder="Enter you email＊">
+                <textarea
+                    class="w-full px-5 py-3 rounded-xl border border-[#eae5de] outline-0 focus:border-[#3898ec] focus:outline focus:outline-1 focus:outline-[#26d586] focus:outline-offset-0 mt-4"
+                    placeholder="Type your question here＊"
+                    rows="9"
+                    style="resize: none;"
+                ></textarea>
+                <button class="accent-btn arrow-btn text-[1.2rem] py-4 pl-8 pr-12">Send message</button>
+            </div>
+            <div class="bg-bgDark pt-20 h-full pb-20 flex flex-col items-center justify-start gap-4" style="margin-right: -100vw; padding-right: 100vw;">
+                <div class="flex flex-row justify-start items-center gap-3 w-[84%] bg-bg rounded-xl p-6 border border-[1px] border-bgDark">
+                    <img class="h-12 w-12" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg" alt="Checkmark icon">
+                    <span class="text-[1.4rem]">Launch your platform in 20 days</span>
+                </div>
+                <div class="flex flex-row justify-start items-center gap-3 w-[84%] bg-bg rounded-xl p-6 border border-[1px] border-bgDark">
+                    <img class="h-12 w-12" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg" alt="Checkmark icon">
+                    <span class="text-[1.4rem]">300+ features to become a market leader</span>
+                </div>
+                <div class="flex flex-row justify-start items-center gap-3 w-[84%] bg-bg rounded-xl p-6 border border-[1px] border-bgDark">
+                    <img class="h-12 w-12" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/644077ecdd74803634b10bc8_check.svg" alt="Checkmark icon">
+                    <span class="text-[1.4rem]">More than 200+ projects launched</span>
+                </div>
+                <div class="flex flex-row justify-start items-center gap-3 w-[84%] bg-bg rounded-xl p-6 border border-[1px] border-bgDark">
+                    <img class="h-12 w-12" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/64457d84a11fb554571793cd_Icon-5.webp" alt="Message icon">
+                    <div class="flex flex-col">
+                        <span class="text-[1.4rem] font-semibold mb-4">Customer support</span>
+                        <a href="mailto:support@atommobility.com" class="text-fgFaded underline">support@atommobility.com</a>
+                    </div>
+                </div>
+                <div class="flex flex-row justify-start items-center gap-3 w-[84%] bg-bg rounded-xl p-6 border border-[1px] border-bgDark">
+                    <img class="h-12 w-12" src="https://cdn.prod.website-files.com/643b7fb453620a82f9cd7a61/64457d84a11fb554571793cd_Icon-5.webp" alt="Message icon">
+                    <div class="flex flex-col">
+                        <span class="text-[1.4rem] font-semibold mb-4">Management</span>
+                        <a href="mailto:arturs@atommobility.com" class="text-fgFaded underline">arturs@atommobility.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="w-full bg-accentDark">
+        <div class="container py-20 pt-28 md:pt-20">
+            <div class="w-full overflow-hidden relative" data-slider="" data-transition="1">
+                <div class="overflow-hidden flex flex-row flex-nowrap w-full items-stretch rounded-[.625rem] bg-bg"
+                    data-slides="">
+                    <div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0"
+                        data-slide="">
+                        <div
+                            class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+                            <div class="space-y-2 sm:space-y-3">
+                                <h2 class="text-[2rem] sm:text-[2.5rem] font-bold">The Story of Qick</h2>
+                                <p class="text-fgFaded font-medium">Spain, operates in 4 cities</p>
+                            </div>
+                            <p class="text-[1rem] sm:text-[1.125rem] font-bold">ATOM Mobility helped Qick to integrate
+                                Segway Max and Acton scooters and launch the platform in record time – 3 days! This is
+                                how Qick became the first sharing operator in the city.</p>
+                            <div class="flex flex-row gap-4 mt-auto">
+                                <button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+                                <button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+                            </div>
+                        </div>
+                        <div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+                            <img alt=""
+                                class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom"
+                                src="/assets/images/index-stories/1.webp" />
+                        </div>
+                    </div>
+                    <div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0"
+                        data-slide="">
+                        <div
+                            class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+                            <div class="space-y-2 sm:space-y-3">
+                                <h2 class="text-[2rem] sm:text-[2.5rem] font-bold">GreenGo chooses ATOM Mobility</h2>
+                                <p class="text-fgFaded font-medium">Slovenia, operates in 4 cities</p>
+                            </div>
+                            <p class="text-[1rem] sm:text-[1.125rem] font-bold">“We spent two years developing a
+                                car-sharing app in-house. And even after all our efforts it still wasn't half as good as
+                                ATOM Mobility's platform.” – Peter Mraz, GreenGo's manager.</p>
+                            <div class="flex flex-row gap-4 mt-auto">
+                                <button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+                                <button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+                            </div>
+                        </div>
+                        <div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+                            <img alt=""
+                                class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom"
+                                src="/assets/images/index-stories/2.webp" />
+                        </div>
+                    </div>
+                    <div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0"
+                        data-slide="">
+                        <div
+                            class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+                            <div class="space-y-2 sm:space-y-3">
+                                <h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Why Go Green City chooses ATOM</h2>
+                                <p class="text-fgFaded font-medium">Switzerland</p>
+                            </div>
+                            <p class="text-[1rem] sm:text-[1.125rem] font-bold">Go Green City quickly landed with ATOM
+                                Mobility as it met Jose's criteria – professional, responsive, and not too big.</p>
+                            <div class="flex flex-row gap-4 mt-auto">
+                                <button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+                                <button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+                            </div>
+                        </div>
+                        <div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+                            <img alt=""
+                                class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom"
+                                src="/assets/images/index-stories/3.webp" />
+                        </div>
+                    </div>
+                    <div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0"
+                        data-slide="">
+                        <div
+                            class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+                            <div class="space-y-2 sm:space-y-3">
+                                <h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Fleet launch in 2 weeks</h2>
+                                <p class="text-fgFaded font-medium">Portugal</p>
+                            </div>
+                            <p class="text-[1rem] sm:text-[1.125rem] font-bold">From zero to launch in 14 days with
+                                branded apps and ready IoT integrations.</p>
+                            <div class="flex flex-row gap-4 mt-auto">
+                                <button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+                                <button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+                            </div>
+                        </div>
+                        <div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+                            <img alt=""
+                                class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom"
+                                src="/assets/images/index-stories/4.webp" />
+                        </div>
+                    </div>
+                    <div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0"
+                        data-slide="">
+                        <div
+                            class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+                            <div class="space-y-2 sm:space-y-3">
+                                <h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Scaling to new cities</h2>
+                                <p class="text-fgFaded font-medium">Poland</p>
+                            </div>
+                            <p class="text-[1rem] sm:text-[1.125rem] font-bold">Expansion from 1 to 6 cities powered by
+                                analytics and heat maps.</p>
+                            <div class="flex flex-row gap-4 mt-auto">
+                                <button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+                                <button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+                            </div>
+                        </div>
+                        <div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+                            <img alt=""
+                                class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom"
+                                src="/assets/images/index-stories/5.webp" />
+                        </div>
+                    </div>
+                    <div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0"
+                        data-slide="">
+                        <div
+                            class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+                            <div class="space-y-2 sm:space-y-3">
+                                <h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Mixed fleet made easy</h2>
+                                <p class="text-fgFaded font-medium">Germany</p>
+                            </div>
+                            <p class="text-[1rem] sm:text-[1.125rem] font-bold">Scooters, bikes, mopeds and cars under
+                                one platform and one app.</p>
+                            <div class="flex flex-row gap-4 mt-auto">
+                                <button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+                                <button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+                            </div>
+                        </div>
+                        <div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+                            <img alt=""
+                                class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom"
+                                src="/assets/images/index-stories/6.webp" />
+                        </div>
+                    </div>
+                    <div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0"
+                        data-slide="">
+                        <div
+                            class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+                            <div class="space-y-2 sm:space-y-3">
+                                <h2 class="text-[2rem] sm:text-[2.5rem] font-bold">From rental to sharing</h2>
+                                <p class="text-fgFaded font-medium">Italy</p>
+                            </div>
+                            <p class="text-[1rem] sm:text-[1.125rem] font-bold">Digital rental upgraded with keyless
+                                access and automated pricing.</p>
+                            <div class="flex flex-row gap-4 mt-auto">
+                                <button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+                                <button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+                            </div>
+                        </div>
+                        <div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+                            <img alt=""
+                                class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom"
+                                src="/assets/images/index-stories/7.webp" />
+                        </div>
+                    </div>
+                    <div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0"
+                        data-slide="">
+                        <div
+                            class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+                            <div class="space-y-2 sm:space-y-3">
+                                <h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Ride-hailing, simplified</h2>
+                                <p class="text-fgFaded font-medium">UAE</p>
+                            </div>
+                            <p class="text-[1rem] sm:text-[1.125rem] font-bold">Automated dispatch and driver app help
+                                keep ETAs low and utilization high.</p>
+                            <div class="flex flex-row gap-4 mt-auto">
+                                <button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+                                <button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+                            </div>
+                        </div>
+                        <div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+                            <img alt=""
+                                class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom"
+                                src="/assets/images/index-stories/8.webp" />
+                        </div>
+                    </div>
+                    <div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0"
+                        data-slide="">
+                        <div
+                            class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+                            <div class="space-y-2 sm:space-y-3">
+                                <h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Lower ops cost</h2>
+                                <p class="text-fgFaded font-medium">Czech Republic</p>
+                            </div>
+                            <p class="text-[1rem] sm:text-[1.125rem] font-bold">Smart task distribution decreased
+                                rebalancing time by 28% month-over-month.</p>
+                            <div class="flex flex-row gap-4 mt-auto">
+                                <button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+                                <button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+                            </div>
+                        </div>
+                        <div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+                            <img alt=""
+                                class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom"
+                                src="/assets/images/index-stories/9.webp" />
+                        </div>
+                    </div>
+                    <div class="w-full h-full transition rounded-[.625rem] overflow-hidden bg-bg flex flex-col lg:flex-row pt-14 lg:pt-0"
+                        data-slide="">
+                        <div
+                            class="order-1 lg:order-2 lg:flex-1 px-6 sm:px-8 lg:px-12 pt-6 sm:pt-10 pb-8 lg:py-20 flex flex-col gap-6">
+                            <div class="space-y-2 sm:space-y-3">
+                                <h2 class="text-[2rem] sm:text-[2.5rem] font-bold">Enterprise reliability</h2>
+                                <p class="text-fgFaded font-medium">Worldwide</p>
+                            </div>
+                            <p class="text-[1rem] sm:text-[1.125rem] font-bold">High uptime and monthly feature releases
+                                keep operators competitive.</p>
+                            <div class="flex flex-row gap-4 mt-auto">
+                                <button class="accent-btn arrow-btn text-fg bg-bgDark hover:bg-bgSubdark">Read the
+                                    story</button>
+                                <button class="accent-btn arrow-btn text-fg bg-transparent hover:bg-transparent">View
+                                    all customers</button>
+                            </div>
+                        </div>
+                        <div class="order-2 lg:order-1 w-full lg:w-[530px] flex-none mt-auto lg:mt-0">
+                            <img alt=""
+                                class="w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full object-cover object-bottom"
+                                src="/assets/images/index-stories/10.webp" />
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="flex flex-row gap-6 absolute top-6 left-4 right-4 lg:top-auto lg:bottom-10 lg:left-[calc(532px+3rem)] lg:right-10 justify-between items-center">
+                    <div class="flex flex-row gap-2" data-classes="bg-dots w-2 h-2 rounded-full" data-dots=""></div>
+                    <div class="flex flex-row gap-4 sm:gap-6">
+                        <div class="w-10 h-10 rounded-full bg-accent text-bg flex items-center justify-center cursor-pointer"
+                            data-prev="">
+                            <span class="block w-full h-full bg-bg scale-150 rotate-[180deg]"
+                                style="mask: url('/assets/icons/arrow-right.svg') center center no-repeat; -webkit-mask: url('/assets/icons/arrow-right.svg') center center no-repeat;"></span>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-accent text-bg flex items-center justify-center cursor-pointer"
+                            data-next="">
+                            <span class="block w-full h-full bg-bg scale-150"
+                                style="mask: url('/assets/icons/arrow-right.svg') center center no-repeat; -webkit-mask: url('/assets/icons/arrow-right.svg') center center no-repeat;"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="pt-[6rem] pb-8 bg-bg">
+        <div class="container grid grid-cols-2 lg:gap-0 gap-y-10 lg:grid-cols-6">
+            <!-- Products -->
+            <ul class="flex flex-col gap-4">
+                <li class="font-bold mb-2 uppercase">Products</li>
+                <li><a class="hover:underline text-fgFaded" href="/products/vehicle-sharing">Vehicle sharing
+                        software</a></li>
+                <li><a class="hver:underline text-fgFaded" href="/products/digital-rental">Digital rental software</a>
+                </li>
+                <li><a class="hover:underline text-fgFaded" href="/products/ride-hailing">Ride-hailing software</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/products/marketplace">Vehicle marketplace</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/pricing">Pricing</a></li>
+            </ul>
+            <!-- Features -->
+            <ul class="flex flex-col gap-4">
+                <li class="font-bold mb-2 uppercase">Features</li>
+                <li><a class="hover:underline text-fgFaded" href="/features/rider-app">Rider app</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/features/dashboard">Dashboard</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/features/operator-app">Operator app</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/features/driver-app">Driver app</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/features">View all features</a></li>
+            </ul>
+            <!-- Use Cases -->
+            <ul class="flex flex-col gap-4">
+                <li class="font-bold mb-2 uppercase">Use Cases</li>
+                <li><a class="hover:underline text-fgFaded" href="/use-cases/car-sharing">Car sharing software</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/use-cases/scooter-sharing">Scooter sharing
+                        software</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/use-cases/bike-sharing">Bike sharing software</a>
+                </li>
+                <li><a class="hover:underline text-fgFaded" href="/use-cases/moped-sharing">Moped sharing software</a>
+                </li>
+                <li><a class="hover:underline text-fgFaded" href="/use-cases">View all use cases</a></li>
+            </ul>
+            <!-- Why ATOM -->
+            <ul class="flex flex-col gap-4">
+                <li class="font-bold mb-2 uppercase">Why ATOM</li>
+                <li><a class="hover:underline text-fgFaded" href="/about">About us</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/customers">Customer stories</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/why-choose-atom">Why choose ATOM</a></li>
+                <li><a class="hover:underline text-fgFaded"
+                        href="https://www.capterra.com/p/191181/ATOM-Mobility/reviews/" rel="noopener"
+                        target="_blank">Capterra reviews</a></li>
+            </ul>
+            <!-- Resources -->
+            <ul class="flex flex-col gap-4">
+                <li class="font-bold mb-2 uppercase">Resources</li>
+                <li><a class="hover:underline text-fgFaded" href="/blog">Blog</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/academy">ATOM Academy</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/hub">HUB</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/faq">FAQs</a></li>
+            </ul>
+            <!-- Connect -->
+            <ul class="flex flex-col gap-4">
+                <li class="font-bold mb-2 uppercase">Connect</li>
+                <li><a class="hover:underline text-fgFaded"
+                        href="mailto:support@atommobility.com">support@atommobility.com</a></li>
+                <li><a class="hover:underline text-fgFaded" href="https://www.linkedin.com/company/atom-mobility/"
+                        rel="noopener" target="_blank">LinkedIn</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/ask">Contact us</a></li>
+                <li><a class="hover:underline text-fgFaded" href="/careers">Careers</a></li>
+                <button class="accent-btn arrow-btn">Request your demo</button>
+            </ul>
+        </div>
+        <div class="container">
+            <hr class="w-full my-6 h-1px bg-fgFaded" />
+            <div class="flex lg:flex-row justify-between items-start lg:items-center flex-col">
+                <div class="gap-4 flex lg:flex-row flex-col lg:mb-0 mb-6 items-start lg:items-center">
+                    <img class="w-60" src="./assets/main/logo.svg" />
+                    <p class="w-64 font-medium text-fgFaded">We empower entrepreneurs to launch &amp; scale mobility
+                        platforms.</p>
+                </div>
+                <div class="flex lg:flex-row flex-col items-start lg:items-center gap-6">
+                    <span class="text-fgFaded font-medium hover:text-accent">
+                        Cookie policy
+                    </span>
+                    <span class="text-fgFaded font-medium hover:text-accent">
+                        Data processing agreement
+                    </span>
+                    <span class="text-fgFaded font-medium hover:text-accent">
+                        © 2025 ATOM Mobility
+                    </span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="/js/script.js"></script>
+</body>
+
+</html>
